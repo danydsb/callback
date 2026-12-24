@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T17:07:05.634Z",
+ "updated": "2026-12-24T18:50:29.779Z",
  "items": [
   {
    "id": 1865297,
@@ -145,9 +145,9 @@
     "HBO Max Amazon Channel"
    ],
    "pop": 9.1,
+   "focus": 78,
    "url": "https://www.hbomax.com/movie/d43cd40d-b507-41b1-9af3-2365392e7144",
-   "seen1": "2026-12-01",
-   "focus": 78
+   "seen1": "2026-12-01"
   },
   {
    "id": 1818957,
@@ -163,9 +163,9 @@
     "Netflix Standard with Ads"
    ],
    "pop": 1.2,
+   "focus": 46,
    "url": "https://www.netflix.com/title/82189300",
-   "seen1": "2026-12-01",
-   "focus": 46
+   "seen1": "2026-12-01"
   },
   {
    "id": 1824693,
@@ -180,8 +180,8 @@
     "Disney Plus"
    ],
    "pop": 1,
-   "seen1": "2026-12-01",
-   "focus": 76
+   "focus": 76,
+   "seen1": "2026-12-01"
   },
   {
    "id": 1824177,
@@ -197,9 +197,9 @@
     "Netflix Standard with Ads"
    ],
    "pop": 1.1,
+   "focus": 72,
    "url": "https://www.netflix.com/title/81735281",
-   "seen1": "2026-12-01",
-   "focus": 72
+   "seen1": "2026-12-01"
   },
   {
    "id": 1828300,
@@ -241,9 +241,9 @@
     "Netflix Standard with Ads"
    ],
    "pop": 0.6,
+   "focus": 69,
    "url": "https://www.netflix.com/title/81751140",
-   "seen1": "2026-12-01",
-   "focus": 69
+   "seen1": "2026-12-01"
   },
   {
    "id": 1858405,
@@ -299,9 +299,9 @@
     "Netflix Standard with Ads"
    ],
    "pop": 0.6,
+   "focus": 48,
    "url": "https://www.netflix.com/title/82112610",
-   "seen1": "2026-12-01",
-   "focus": 48
+   "seen1": "2026-12-01"
   },
   {
    "id": 1808123,
@@ -398,9 +398,9 @@
     "Netflix Standard with Ads"
    ],
    "pop": 1.2,
+   "focus": 76,
    "url": "https://www.netflix.com/title/82639316",
-   "seen1": "2026-12-01",
-   "focus": 76
+   "seen1": "2026-12-01"
   },
   {
    "id": 1716365,
@@ -461,9 +461,9 @@
     "HBO Max Amazon Channel"
    ],
    "pop": 0.4,
+   "focus": 52,
    "url": "https://www.hbomax.com/movies/josh-johnson-symphony/47fa368e-d91d-4da7-856b-32ff6c870733",
-   "seen1": "2026-12-01",
-   "focus": 52
+   "seen1": "2026-12-01"
   },
   {
    "id": 1660612,
@@ -1003,9 +1003,9 @@
     "Netflix Standard with Ads"
    ],
    "pop": 0.6,
+   "focus": 84,
    "url": "https://www.netflix.com/title/81944037",
-   "seen1": "2026-12-01",
-   "focus": 84
+   "seen1": "2026-12-01"
   },
   {
    "id": 1470236,
@@ -1034,8 +1034,8 @@
    "text": "Showcasing List's sardonic comedic style and self-depricating humor, Small Ball finds him tackling themes of fatherhood, friendship, and the absurdities of everday life shortly after the birth of his first child.",
    "fr": [],
    "pop": 0.4,
-   "seen1": "2026-12-01",
-   "url": "https://www.youtube.com/watch?v=WXAEFZ-z_ns"
+   "url": "https://www.youtube.com/watch?v=WXAEFZ-z_ns",
+   "seen1": "2026-12-01"
   },
   {
    "id": 1462313,
@@ -1781,8 +1781,8 @@
     "Plex"
    ],
    "pop": 0.7,
-   "seen1": "2026-12-01",
-   "focus": 49
+   "focus": 49,
+   "seen1": "2026-12-01"
   },
   {
    "id": 1216389,
@@ -1795,8 +1795,8 @@
    "text": "In his very first stand-up special, Shane Torres brings his homegrown Texas edge to his NYC neighborhood to talk about life as a touring comedian, ex-girlfriends, and adult roommates.",
    "fr": [],
    "pop": 0.3,
-   "seen1": "2026-12-01",
-   "url": "https://www.youtube.com/watch?v=C9mHurqZh_0"
+   "url": "https://www.youtube.com/watch?v=C9mHurqZh_0",
+   "seen1": "2026-12-01"
   },
   {
    "id": 1200108,
@@ -2736,8 +2736,8 @@
    "text": "In his follow up to his hit special “I Hate Myself” Joe List discusses riding a rollercoaster with children, intercourse with his wife, watching sexy movies with his parents and much more. Filmed live at the Village Underground in NYC and produced independently this is List at the top of his Stand Up game.",
    "fr": [],
    "pop": 0.3,
-   "seen1": "2026-12-01",
-   "url": "https://www.youtube.com/watch?v=0MOGB0nBHpg"
+   "url": "https://www.youtube.com/watch?v=0MOGB0nBHpg",
+   "seen1": "2026-12-01"
   },
   {
    "id": 955384,
