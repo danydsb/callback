@@ -21,5 +21,11 @@
   "id": 1859842,
   "date": "2026-12-24",
   "label": "À voir ce soir"
- }
+ },
+ "hideChannels": [
+  "Comedy Central",
+  "Comedy Central Stand-Up",
+  "Key & Peele",
+  "Saturday Night Live"
+ ]
 }
