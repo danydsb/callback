@@ -1,0 +1,488 @@
+[
+ {
+  "name": "Ali Wong",
+  "tmdb": 591835,
+  "photo": "/vpVDlzPIIzgwdO23MbbwvfmPtXQ.jpg"
+ },
+ {
+  "name": "Andrew Schulz",
+  "tmdb": 1880755,
+  "photo": "/ioK3vQ8JkL9lqzXKUCua64ixuEm.jpg"
+ },
+ {
+  "name": "Anthony Jeselnik",
+  "tmdb": 1224942,
+  "spotify": "4AF9rlxnZLtau1tmBTzqaj",
+  "photo": "/9hOiK8kuUAeqaqESFs8Wxlpc4Fd.jpg"
+ },
+ {
+  "name": "Ari Shaffir",
+  "tmdb": 1137588,
+  "photo": "/pG0JYsygQpFPVctuj7i39TAhiJs.jpg"
+ },
+ {
+  "name": "Atsuko Okatsuka",
+  "tmdb": 932639,
+  "spotify": "2thvyY15zQf1lqmXo2DeBx",
+  "photo": "/iHMzMqLfiKcyOvXcR4KekkS6vII.jpg"
+ },
+ {
+  "name": "Aziz Ansari",
+  "tmdb": 86626,
+  "spotify": "69aNbZCZeKidReZrAyXFdP",
+  "photo": "/yUeQHM4ycUXrUgRWgKVYKNmKxfJ.jpg"
+ },
+ {
+  "name": "Bert Kreischer",
+  "tmdb": 1187274,
+  "spotify": "5ockbqgGT6UUo35PgmTZnI",
+  "photo": "/oXgdaIBFOIjQkbrq3JfJflZFTa6.jpg"
+ },
+ {
+  "name": "Beth Stelling",
+  "tmdb": 1625019,
+  "photo": "/v3gfzW8TsIi0mNgayH0MsNKgKog.jpg"
+ },
+ {
+  "name": "Bill Burr",
+  "tmdb": 109708,
+  "photo": "/4U95TX23X97OK9csaKVwzqAjFUV.jpg"
+ },
+ {
+  "name": "Bo Burnham",
+  "tmdb": 115128,
+  "photo": "/xMAatohXadCfz9ipvqvIaTLwOmV.jpg"
+ },
+ {
+  "name": "Bobby Lee",
+  "tmdb": 198149,
+  "photo": "/90TyhVb7OfyHPmj3ZVX6hEjHGlD.jpg"
+ },
+ {
+  "name": "Brian Regan",
+  "tmdb": 83995,
+  "photo": "/mtcy1E7FAhVIiJE5XMIIRPn8nWh.jpg"
+ },
+ {
+  "name": "Chad Daniels",
+  "tmdb": 1698816,
+  "photo": "/e3pXIVgQGEtk10iIe9qRoUEfjVe.jpg"
+ },
+ {
+  "name": "Chelsea Handler",
+  "tmdb": 151254,
+  "photo": "/b9Yljl32sPMJQQd3mQ1eKNsTfu6.jpg"
+ },
+ {
+  "name": "Chris Fleming",
+  "tmdb": 2051375,
+  "photo": null
+ },
+ {
+  "name": "Chris Rock",
+  "tmdb": 2632,
+  "photo": "/5lILFeBvX3sC0EfbHhrvMEc7bPD.jpg"
+ },
+ {
+  "name": "Colin Quinn",
+  "tmdb": 1219901,
+  "photo": "/yj0M3D1bQDxmIyIuUfFBVHucEtP.jpg"
+ },
+ {
+  "name": "Dan Soder",
+  "tmdb": 1578815,
+  "spotify": "7kYZcyNwKnGLDeAFDACfWf",
+  "photo": "/v4RINpMo8sg8ACAFZYfLhqR9o5p.jpg"
+ },
+ {
+  "name": "Dave Attell",
+  "tmdb": 65923,
+  "spotify": "0GjpCwxz0C042nPj6K8KyI",
+  "photo": "/3x9OmPSyPtLuvq6Efvqfu5H85D3.jpg"
+ },
+ {
+  "name": "Dave Chappelle",
+  "tmdb": 4169,
+  "photo": "/hDVe67wjmjtbOTzDrFaJfcobcE.jpg"
+ },
+ {
+  "name": "Demetri Martin",
+  "tmdb": 84075,
+  "photo": "/poesoCgSdYtCFEqWbrh6499qOac.jpg"
+ },
+ {
+  "name": "Eddie Pepitone",
+  "tmdb": 1214063,
+  "photo": "/wP39nqElulcTc1Er62SC7ILGXdN.jpg"
+ },
+ {
+  "name": "Emmy Blotnick",
+  "tmdb": 2892997,
+  "photo": null
+ },
+ {
+  "name": "Fortune Feimster",
+  "tmdb": 1183672,
+  "photo": "/9f2p2T61K4pIvKQMLRlow8znkXU.jpg"
+ },
+ {
+  "name": "Gabriel Iglesias",
+  "tmdb": 86498,
+  "photo": "/8Bjy3RZ5TfNs3oUOUpxTv84G01f.jpg"
+ },
+ {
+  "name": "Gary Gulman",
+  "tmdb": 1123616,
+  "spotify": "1e6dQzOjEh1eHhme10gUjm",
+  "photo": "/5NnfK5ujSNZzl1psTBtlbMDGg6W.jpg"
+ },
+ {
+  "name": "Gianmarco Soresi",
+  "tmdb": 1928556,
+  "spotify": "4XmoOoFzmlgZ5AdnqL9zT0",
+  "photo": "/qYorunvxNAN8Y5D6pAbuQyG2J7Z.jpg"
+ },
+ {
+  "name": "Hannah Berner",
+  "tmdb": 2255227,
+  "photo": "/eiuq2hrzekx4dBkHfkWPtqySoQx.jpg"
+ },
+ {
+  "name": "Hannah Gadsby",
+  "tmdb": 1434819,
+  "photo": "/muniJCyvEKACJaijKZZl0T9qZe7.jpg"
+ },
+ {
+  "name": "Hasan Minhaj",
+  "tmdb": 552252,
+  "photo": "/6vHHhLnbKBCPmYc90qAV2Cde95F.jpg"
+ },
+ {
+  "name": "Ilana Glazer",
+  "tmdb": 1325716,
+  "photo": "/etW0YsMvj67bSRuJCsevpAOLsWf.jpg"
+ },
+ {
+  "name": "Iliza Shlesinger",
+  "tmdb": 96316,
+  "spotify": "62YT0QLaqrFT04TgRkN4El",
+  "photo": "/unLgZ3g6hyViIyGlT1suqZzCyRQ.jpg"
+ },
+ {
+  "name": "Jacqueline Novak",
+  "tmdb": 3319727,
+  "photo": "/hmvxEkSMM6qaw651xsgBI5F7XfS.jpg"
+ },
+ {
+  "name": "Janelle James",
+  "tmdb": 2692283,
+  "photo": "/vLiXGdCRCfWhamrPdUGYiBRZk6y.jpg"
+ },
+ {
+  "name": "Jenny Slate",
+  "tmdb": 213001,
+  "photo": "/mMxsNO6r966ut0sordYzj2iDOb6.jpg"
+ },
+ {
+  "name": "Jerrod Carmichael",
+  "tmdb": 1400880,
+  "photo": "/v1i5xodXbPw3blXYg4v0HmH3PGK.jpg"
+ },
+ {
+  "name": "Jerry Seinfeld",
+  "tmdb": 16377,
+  "photo": "/9OSptNQPVCUKZs1J3tqKcwtaB2v.jpg"
+ },
+ {
+  "name": "Jim Gaffigan",
+  "tmdb": 84407,
+  "spotify": "0f4zEF6vddRYg7Y3GDL8lk",
+  "photo": "/dhguhHxIrb26jvPznBt8y25Fb2U.jpg"
+ },
+ {
+  "name": "Jim Jefferies",
+  "tmdb": 142516,
+  "photo": "/9aXUZkKKQM8FVHzLJkd6MjesqBq.jpg"
+ },
+ {
+  "name": "Jo Koy",
+  "tmdb": 114394,
+  "photo": "/rbD9UnkYFYsmewSn2YFPI8lL5UI.jpg"
+ },
+ {
+  "name": "Joe List",
+  "tmdb": 2432951,
+  "spotify": "6h8CmccafKIJ7bhfY4m9b6",
+  "photo": "/aup2QeIbDiRkajUA7xq4ep2uVkX.jpg"
+ },
+ {
+  "name": "John Mulaney",
+  "tmdb": 933558,
+  "spotify": "5K6CrtQfpRipgTDZbaSj7k",
+  "photo": "/i3dGv3WoIONVLSlOpW4NIaT8Fs2.jpg"
+ },
+ {
+  "name": "Jon Rudnitsky",
+  "tmdb": 1714925,
+  "photo": "/54FaWVPJUyLQ85Bw3uiY9bBLsBb.jpg"
+ },
+ {
+  "name": "Josh Johnson",
+  "tmdb": 2600521,
+  "spotify": "25XSZ0xFRu0lFRL3eqBPkc",
+  "photo": "/xXxibKj0cGRJugNHS8GZAsg9TZk.jpg"
+ },
+ {
+  "name": "Kathleen Madigan",
+  "tmdb": 96317,
+  "photo": "/i8ftWeS8BTHe4KKodX9cOVQIcTE.jpg"
+ },
+ {
+  "name": "Katt Williams",
+  "tmdb": 58926,
+  "photo": "/fYnrBTxywuWTHqoRkXj1lEvcNaO.jpg"
+ },
+ {
+  "name": "Kevin Hart",
+  "tmdb": 55638,
+  "photo": "/byiNydUlM6oP8diA7WMvYbNM7a1.jpg"
+ },
+ {
+  "name": "Kountry Wayne",
+  "tmdb": 3615915,
+  "photo": "/pAjFwLb90JK9XRQyznv13rbaFLj.jpg"
+ },
+ {
+  "name": "Kumail Nanjiani",
+  "tmdb": 466505,
+  "spotify": "0OWkoGQazO21zl2p0Pmt8b",
+  "photo": "/9EyrK1Cv7ey1h1GgmsVAOn45w6G.jpg"
+ },
+ {
+  "name": "Kyle Kinane",
+  "tmdb": 448526,
+  "photo": "/zmeaMS8vh3eVoQLKY0gjwhpdhrc.jpg"
+ },
+ {
+  "name": "Leanne Morgan",
+  "tmdb": 1018045,
+  "spotify": "0ZlrC5hNbDpa5eKxieh27d",
+  "photo": "/e2BhxZdgZKzDxita7MUbo3c9JgK.jpg"
+ },
+ {
+  "name": "Louis C.K.",
+  "tmdb": 52849,
+  "spotify": "4fQii15cX3Q0ZkjCdsIxkZ",
+  "photo": "/1ii770zdeX62UFGawTmNr2vddYb.jpg"
+ },
+ {
+  "name": "Marc Maron",
+  "tmdb": 1231717,
+  "spotify": "66VG2mrV8hpXCAiPI5WYG6",
+  "photo": "/xzRBK8hR6693VQWmr3Wx2UVoA5P.jpg"
+ },
+ {
+  "name": "Marcello Hernández",
+  "tmdb": 3725495,
+  "photo": "/1HwInMPGpJ9Ne2eHe1Zirk6IDSN.jpg"
+ },
+ {
+  "name": "Maria Bamford",
+  "tmdb": 60278,
+  "spotify": "7bF1kZnhlO55twMXqZQIhX",
+  "photo": "/7nhgW2aGeSEL9aN3ThhM8KXwzmh.jpg"
+ },
+ {
+  "name": "Mark Normand",
+  "tmdb": 1580615,
+  "spotify": "4v2EAnUwLjcPByDLCcNmmh",
+  "photo": "/5oACmUz1qzGBonT6riBvUwpDjE4.jpg"
+ },
+ {
+  "name": "Matt Rife",
+  "tmdb": 1946119,
+  "photo": "/htkMef7qxya47Fbei9t9t1k5l7O.jpg"
+ },
+ {
+  "name": "Michelle Buteau",
+  "tmdb": 1475128,
+  "photo": "/mgAH1JsATQXsQPwquuNJpqux4TO.jpg"
+ },
+ {
+  "name": "Michelle Wolf",
+  "tmdb": 1710444,
+  "photo": "/awJKwkheRtjahSbH36hWd84BTHb.jpg"
+ },
+ {
+  "name": "Mike Birbiglia",
+  "tmdb": 113373,
+  "spotify": "7LA4bHpsuQA1bNuxHpqeIT",
+  "photo": "/cHMnptX86nuvQfpWox2uhIs0OMl.jpg"
+ },
+ {
+  "name": "Moses Storm",
+  "tmdb": 1385058,
+  "photo": "/dY1R7NPTB3S5X3V7lqqadAKGuLY.jpg"
+ },
+ {
+  "name": "Ms. Pat",
+  "tmdb": null,
+  "alias": "Patricia Williams"
+ },
+ {
+  "name": "Nate Bargatze",
+  "tmdb": 1337794,
+  "spotify": "7ySGZcqhTpH02Is5MZ0cfU",
+  "photo": "/60KdELrwXRuNAKJveTaZIpHyDUU.jpg"
+ },
+ {
+  "name": "Neal Brennan",
+  "tmdb": 57692,
+  "spotify": "1T0Rw3cHL6oFTdEIRojLgv",
+  "photo": "/dc7A11efmuX8DEVRnGTCcShuIyo.jpg"
+ },
+ {
+  "name": "Nick Kroll",
+  "tmdb": 208519,
+  "photo": "/fNiOuEKeBtELGdhKn4lxXq4O7YP.jpg"
+ },
+ {
+  "name": "Nikki Glaser",
+  "tmdb": 552243,
+  "spotify": "0uLhSelHWVPHYhC4zMN4bn",
+  "photo": "/zF2UyqN6000VpUkgXVnM9JHuAhW.jpg"
+ },
+ {
+  "name": "Patton Oswalt",
+  "tmdb": 10872,
+  "spotify": "6YvKo1VtZxCoT8IkbAYswy",
+  "photo": "/ljQvjbPmcIAl205Lb2Mu4CW8WO7.jpg"
+ },
+ {
+  "name": "Pete Davidson",
+  "tmdb": 1427948,
+  "photo": "/f3kubnZu3KgMniExcq9nJy8RwjW.jpg"
+ },
+ {
+  "name": "Pete Holmes",
+  "tmdb": 1177838,
+  "spotify": "728ycbzLcFEbkixT3RIyXt",
+  "photo": "/3iwuKKYe9qGmXXQ63qHnrnWMTij.jpg"
+ },
+ {
+  "name": "Ramy Youssef",
+  "tmdb": 1382987,
+  "photo": "/uLQWOoq11TKqnLfJBu90aKEGj8O.jpg"
+ },
+ {
+  "name": "Robby Hoffman",
+  "tmdb": 3042851,
+  "spotify": "0HCeCOWJ00sHU78v0MowVs",
+  "photo": "/2i6JMFbjhnXfKp2ySmTgro8lgR0.jpg"
+ },
+ {
+  "name": "Ronny Chieng",
+  "tmdb": 1319469,
+  "photo": "/yRUGjqALyg1LcJO75cO58cVJ2ud.jpg"
+ },
+ {
+  "name": "Rory Scovel",
+  "tmdb": 509193,
+  "photo": "/5YjzkFvHUjEyDTg8JitAHgfYY1J.jpg"
+ },
+ {
+  "name": "Rosebud Baker",
+  "tmdb": 1355795,
+  "spotify": "4lh6MwZPgq6ZMzl4BHVIpq",
+  "photo": "/9M4ZllGlhaE6VF8khW87qu9wiLp.jpg"
+ },
+ {
+  "name": "Roy Wood Jr.",
+  "tmdb": 1680420,
+  "photo": "/89v3aDM1foCVaoGPxZoKO4E81kC.jpg"
+ },
+ {
+  "name": "Ryan Hamilton",
+  "tmdb": 1595614,
+  "photo": null
+ },
+ {
+  "name": "Sam Morril",
+  "tmdb": 2128773,
+  "spotify": "59aaupC28deoijV43wWkvW",
+  "photo": "/cM9bWItwSDnR1rPa6Wx3ro6bTKG.jpg"
+ },
+ {
+  "name": "Sarah Silverman",
+  "tmdb": 7404,
+  "photo": "/g5G711XyVokJm2RoItpkaHa8mkQ.jpg"
+ },
+ {
+  "name": "Sebastian Maniscalco",
+  "tmdb": 299743,
+  "photo": "/bvJQGVOI8fJ9Y4eAvYqoQcOAbHZ.jpg"
+ },
+ {
+  "name": "Shane Gillis",
+  "tmdb": 3231008,
+  "photo": "/ijRXBDjfazwne2jxjWEaaWqPw2.jpg"
+ },
+ {
+  "name": "Shane Torres",
+  "tmdb": 2600542,
+  "spotify": "0LinCOHjbHcQUnmaS8UlZJ",
+  "photo": null
+ },
+ {
+  "name": "Stavros Halkias",
+  "tmdb": 1400595,
+  "photo": "/ifNnV7bO0DHzDEn1Dr5lKYW1mkp.jpg"
+ },
+ {
+  "name": "Taylor Tomlinson",
+  "tmdb": 2534682,
+  "photo": "/mEPr6NpIxP0Etfx8DLlcONdVWLd.jpg"
+ },
+ {
+  "name": "Theo Von",
+  "tmdb": 1226529,
+  "photo": "/mpHwqrgqlCGSdgCHzA6oKh6slZG.jpg"
+ },
+ {
+  "name": "Tig Notaro",
+  "tmdb": 220088,
+  "spotify": "2qWOTC15qbAUKtaH477oLC",
+  "photo": "/tdZ6XLzIaK0HWWPSM2B5OrOqUC0.jpg"
+ },
+ {
+  "name": "Todd Barry",
+  "tmdb": 176031,
+  "photo": null
+ },
+ {
+  "name": "Tom Segura",
+  "tmdb": 1238012,
+  "spotify": "35RBpU3B1LxkEkKXYHDUqq",
+  "photo": "/pTZX2QXdUeJ1bvEWqKYsCF2HKkS.jpg"
+ },
+ {
+  "name": "Trevor Noah",
+  "tmdb": 131133,
+  "photo": "/aieKi9QnuEjBV2j46UR4NIIqa0K.jpg"
+ },
+ {
+  "name": "Wanda Sykes",
+  "tmdb": 27102,
+  "photo": "/toPTeiRGN1Ha0DaXl8587i9aHUi.jpg"
+ },
+ {
+  "name": "Whitney Cummings",
+  "tmdb": 66555,
+  "photo": "/eZFqm8ydIZWc9cTxjyI2f2jTdlU.jpg"
+ },
+ {
+  "name": "Zarna Garg",
+  "tmdb": 4030542,
+  "photo": "/6iNlWvcQ6Pn9RLBvm2Hc6pL3juU.jpg"
+ }
+]
