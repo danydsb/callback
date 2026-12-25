@@ -22,8 +22,5 @@
   "date": "2026-12-24",
   "label": "À voir ce soir"
  },
- "hideChannels": [
-  "Key & Peele",
-  "Saturday Night Live"
- ]
+ "hideChannels": []
 }
