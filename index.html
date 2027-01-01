@@ -196,11 +196,14 @@ let grav=null,last=0,hits=0; // dès la première vraie secousse
 function onMove(e){const g=e.accelerationIncludingGravity;if(!g||g.x===null)return;if(!grav){grav={x:g.x,y:g.y,z:g.z};return}
   for(const k of'xyz')grav[k]+=(g[k]-grav[k])*.06;const n=Date.now();if(Math.hypot(g.x-grav.x,g.y-grav.y,g.z-grav.z)<7)return;
   if(n-last>300)hits=0;last=n;if(++hits>=4&&n-lastShake>1200&&$('gift').hidden){lastShake=n;hits=0;cats(5)}}
-let listening=false;
-function motion(){if(listening||!window.DeviceMotionEvent)return;const on=()=>{if(!listening){listening=true;addEventListener('devicemotion',onMove)}};
-  if(!DeviceMotionEvent.requestPermission)return on();DeviceMotionEvent.requestPermission().then(r=>{if(r==='granted'){on();delete st.noShake}else st.noShake=true;save()}).catch(()=>{})}
+let listening=false,refused=false;
+async function motion(){if(listening)return'ok';if(!window.DeviceMotionEvent)return'absent';const on=()=>{if(!listening){listening=true;addEventListener('devicemotion',onMove)}return'ok'};
+  if(!DeviceMotionEvent.requestPermission)return on();
+  try{const r=await DeviceMotionEvent.requestPermission();if(r==='granted'){refused=false;delete st.shakeNo;delete st.noShake;save();return on()}
+    if(!refused){refused=true;st.shakeNo=(st.shakeNo||0)+1;save()}return'refus'}catch{return'erreur'}}
+const shakeText=()=>listening?'Activé. Secoue ton téléphone pour voir.':'';
 const push=HOSTED&&'serviceWorker'in navigator,alone=matchMedia('(display-mode:standalone)').matches||navigator.standalone;
-function settings(msg=''){$('dlg').innerHTML=`<button class="rd x" data-a="close" aria-label="Fermer" style="background:var(--fill);color:var(--ink)">${ic('x')}</button><div class="set"><h1>Réglages</h1>${push?`<div><h2>Notifications</h2><p class="sub" style="margin:6px 0 12px">Une alerte à 9 h quand un special est annoncé ou sort.</p>${alone?'<button class="btn p w" data-a="push">Activer les notifications</button>':'<p>Ajoute d’abord Callback à l’écran d’accueil : Partager, puis « Sur l’écran d’accueil ».</p>'}<p id="pm" role="status" style="margin-top:10px">${msg}</p></div>`:''}<div><h2 style="margin-bottom:12px">Saison</h2><div class="wrap">${Object.entries(SEASONS).map(([k,l])=>`<button class="pill ${st.season===k?'on':''}" data-a="season" data-v="${k}" aria-pressed="${st.season===k}">${l}</button>`).join('')}</div></div><button class="btn w" data-a="gift">Revoir le mot</button><p class="sub">Données et images : TMDB. Ce produit utilise l’API de TMDB mais n’est ni approuvé ni certifié par TMDB. Disponibilités en France : JustWatch. Dernière mise à jour : ${new Date(UPD).toLocaleDateString('fr-FR',{day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'})}.</p></div>`}
+function settings(msg=''){$('dlg').innerHTML=`<button class="rd x" data-a="close" aria-label="Fermer" style="background:var(--fill);color:var(--ink)">${ic('x')}</button><div class="set"><h1>Réglages</h1>${push?`<div><h2>Notifications</h2><p class="sub" style="margin:6px 0 12px">Une alerte à 9 h quand un special est annoncé ou sort.</p>${alone?'<button class="btn p w" data-a="push">Activer les notifications</button>':'<p>Ajoute d’abord Callback à l’écran d’accueil : Partager, puis « Sur l’écran d’accueil ».</p>'}<p id="pm" role="status" style="margin-top:10px">${msg}</p></div>`:''}<div><h2>Secouer le téléphone</h2><p class="sub" style="margin:6px 0 12px">Une surprise apparaît quand tu secoues. L’iPhone demande l’accès aux mouvements.</p>${listening?'':'<button class="btn w" data-a="shake">Autoriser les mouvements</button>'}<p id="sm" role="status" style="margin-top:10px">${shakeText()}</p></div><div><h2 style="margin-bottom:12px">Saison</h2><div class="wrap">${Object.entries(SEASONS).map(([k,l])=>`<button class="pill ${st.season===k?'on':''}" data-a="season" data-v="${k}" aria-pressed="${st.season===k}">${l}</button>`).join('')}</div></div><button class="btn w" data-a="gift">Revoir le mot</button><p class="sub">Données et images : TMDB. Ce produit utilise l’API de TMDB mais n’est ni approuvé ni certifié par TMDB. Disponibilités en France : JustWatch. Dernière mise à jour : ${new Date(UPD).toLocaleDateString('fr-FR',{day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'})}.</p></div>`}
 const b64=b=>btoa(String.fromCharCode(...new Uint8Array(b))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
 async function enable(){const m=t=>{$('pm').textContent=t};try{
   if(await Notification.requestPermission()!=='granted')return m('Notifications refusées. Tu peux les autoriser dans Réglages, Notifications, Callback.');
@@ -217,6 +220,7 @@ const A={
   season(v){st.season=v;draw();settings()},lucky(){cur=mode=null;luck();open()},time(v){draw1(+v)},again(){draw1(T)},
   gift(){$('dlg').close();gift()},open(){st.noel26=true;$('gift').classList.add('bye');setTimeout(()=>{$('gift').hidden=true;$('gift').classList.remove('bye')},550)},
   cat(){cats(3);motion()},
+  async shake(){const r=await motion();if(!$('sm'))return;if(r==='ok'){settings();return}$('sm').textContent=r==='refus'?'L’iPhone a gardé le refus. Ferme complètement Callback (glisse l’app vers le haut), rouvre-la, puis touche « Autoriser ».':'Impossible ici. Ferme et rouvre Callback, puis réessaie.'},
   push:enable,copy(){navigator.clipboard.writeText(CODE).then(()=>{$('pm').textContent='Code copié. Envoie-le par message.'},()=>{$('pm').textContent='Copie impossible, réessaie.'})}
 };
 const noelNow=()=>{const d=now();return d.getFullYear()===2026&&d.getMonth()===11&&d.getDate()<=26};
@@ -226,7 +230,7 @@ function snow(){if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;
   const f=Array.from({length:70},()=>({x:Math.random()*W,y:Math.random()*H-H,s:(1+Math.random()*2.6)*r,v:(.5+Math.random()*1.1)*r,p:Math.random()*7}));
   (function go(){if($('gift').hidden||!c.isConnected)return;x.clearRect(0,0,W,H);x.fillStyle='#ffffffd0';for(const e of f){e.y+=e.v;e.p+=.012;e.x+=Math.sin(e.p)*.4*r;if(e.y>H+9){e.y=-9;e.x=Math.random()*W}x.beginPath();x.arc(e.x,e.y,e.s,0,7);x.fill()}requestAnimationFrame(go)})()}
 // iOS oublie l'accès aux mouvements à chaque fermeture : on le redemande au premier toucher de chaque ouverture
-document.addEventListener('click',e=>{if(!listening&&!st.noShake&&$('gift').hidden&&!e.target.closest('a,[data-a=cat]'))motion()},true);
+document.addEventListener('click',e=>{if(!listening&&!refused&&(st.shakeNo||0)<3&&$('gift').hidden&&!e.target.closest('a,[data-a=cat],[data-a=shake]'))motion()},true);
 document.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(!b){if(e.target===$('dlg'))$('dlg').close();return}const{a,v}=b.dataset;const D=!!b.closest('dialog');A[a](v);save();if(['follow','list','seen','rate'].includes(a))[...(D?$('dlg'):document).querySelectorAll(`[data-a=${a}]`)].filter(x=>x.dataset.v===v).forEach(x=>x.classList.add('beat'));if(!b.isConnected)[...(D?$('dlg'):document).querySelectorAll('[data-a]')].find(x=>x.dataset.a===a&&x.dataset.v===v)?.focus({preventScroll:true})});
 document.addEventListener('input',e=>{if(e.target.id==='q'){q=e.target.value;limit=60;$('res').innerHTML=results()}});
 $('dlg').addEventListener('close',()=>{cur=mode=null});
