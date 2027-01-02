@@ -1,6 +1,20 @@
 {
- "updated": "2027-01-01T03:31:09.021Z",
+ "updated": "2027-01-02T03:04:54.596Z",
  "items": [
+  {
+   "id": 1895413,
+   "title": "Enough for Everybody",
+   "who": "Joe List",
+   "date": null,
+   "min": 59,
+   "poster": null,
+   "back": null,
+   "text": "A live recorded stand up comedy special performed at the Village Underground in New York by comedian Joe List.",
+   "fr": [],
+   "pop": 0,
+   "url": "https://www.youtube.com/watch?v=fkE8_bHaXiU",
+   "seen1": "2027-01-02"
+  },
   {
    "id": 1865297,
    "title": "MISTER WHATEVER",
@@ -69,7 +83,7 @@
    "back": null,
    "text": "In the hour, Soder talks funny life lessons in sobriety, the perils of pet-sitting and the absurdities of aging.",
    "fr": [],
-   "pop": 0.5,
+   "pop": 0.6,
    "seen1": "2026-12-29"
   },
   {
@@ -97,7 +111,7 @@
    "back": null,
    "text": "In 2015, Jon Rudnitsky landed his dream job as a cast member of Saturday Night Live. One season later, he was fired. Over the next decade, he toured comedy clubs and small venues across the country, trying to rebuild a career that never became what he imagined.  Special Boy is an intimate documentary about a comedian searching for what’s next after losing his dream job.",
    "fr": [],
-   "pop": 1.6,
+   "pop": 1.9,
    "seen1": "2026-12-01"
   },
   {
@@ -145,7 +159,7 @@
     "HBO Max",
     "HBO Max Amazon Channel"
    ],
-   "pop": 2.7,
+   "pop": 2.5,
    "focus": 78,
    "url": "https://www.hbomax.com/movie/d43cd40d-b507-41b1-9af3-2365392e7144",
    "seen1": "2026-12-01"
@@ -225,7 +239,7 @@
    "back": "/waBQnicEX8ll7CeqskYup7prbQ6.jpg",
    "text": "In January of 2025, comedian Rory Scovel did ten straight nights of shows from Union Hall in Brooklyn, New York where he experimented with improvising stand-up alongside different musicians who were also improvising their music. This is the full length recording of the second show, accompanied that night by Grammy Award-winning composer Bill Sherman.",
    "fr": [],
-   "pop": 1.6,
+   "pop": 1.7,
    "seen1": "2026-12-01"
   },
   {
@@ -241,7 +255,7 @@
     "Netflix",
     "Netflix Standard with Ads"
    ],
-   "pop": 1,
+   "pop": 1.2,
    "focus": 69,
    "url": "https://www.netflix.com/title/81751140",
    "seen1": "2026-12-01"
@@ -299,7 +313,7 @@
     "Netflix",
     "Netflix Standard with Ads"
    ],
-   "pop": 0.6,
+   "pop": 0.5,
    "focus": 48,
    "url": "https://www.netflix.com/title/82112610",
    "seen1": "2026-12-01"
@@ -330,7 +344,7 @@
     "Netflix",
     "Netflix Standard with Ads"
    ],
-   "pop": 0.5,
+   "pop": 0.6,
    "url": "https://www.netflix.com/title/82155480",
    "seen1": "2026-12-01"
   },
@@ -347,7 +361,7 @@
     "Netflix",
     "Netflix Standard with Ads"
    ],
-   "pop": 0.8,
+   "pop": 1,
    "url": "https://www.netflix.com/title/81697661",
    "seen1": "2026-12-01"
   },
@@ -364,7 +378,7 @@
     "Netflix",
     "Netflix Standard with Ads"
    ],
-   "pop": 1.9,
+   "pop": 2,
    "url": "https://www.netflix.com/title/82055929",
    "seen1": "2026-12-01"
   },
@@ -398,7 +412,7 @@
     "Netflix",
     "Netflix Standard with Ads"
    ],
-   "pop": 1.3,
+   "pop": 1.1,
    "focus": 76,
    "url": "https://www.netflix.com/title/82639316",
    "seen1": "2026-12-01"
@@ -416,7 +430,7 @@
     "Netflix",
     "Netflix Standard with Ads"
    ],
-   "pop": 0.4,
+   "pop": 0.3,
    "url": "https://www.netflix.com/title/82023208",
    "seen1": "2026-12-01"
   },
@@ -430,7 +444,7 @@
    "back": "/ocoWXymc29czVzRBDgp1THJBOAm.jpg",
    "text": "In the follow-up to her critically acclaimed album PARTY NIGHTS, Emmy Blotnick returns to the stage of Brooklyn’s Union Hall with absurd yet relatable takes on marriage, dogs, and getting lost in Sephora. Crack open a fresh jar of Jennifer Lopez-brand butt cream and enjoy Emmy Blotnick’s latest special WHAT’S HER SECRET?",
    "fr": [],
-   "pop": 0.4,
+   "pop": 0.6,
    "seen1": "2026-12-01"
   },
   {
@@ -445,7 +459,7 @@
    "fr": [
     "Disney Plus"
    ],
-   "pop": 0.4,
+   "pop": 0.5,
    "seen1": "2026-12-01"
   },
   {
@@ -461,7 +475,7 @@
     "HBO Max",
     "HBO Max Amazon Channel"
    ],
-   "pop": 0.5,
+   "pop": 0.4,
    "focus": 52,
    "url": "https://www.hbomax.com/movies/josh-johnson-symphony/47fa368e-d91d-4da7-856b-32ff6c870733",
    "seen1": "2026-12-01"
@@ -510,7 +524,7 @@
    "back": null,
    "text": "Follows comedian Patton Oswalt with new takes on parenting, living with a cat who sees ghosts, yard cleaning videos, artificial intelligence, and more.",
    "fr": [],
-   "pop": 1.1,
+   "pop": 1.5,
    "seen1": "2026-12-01"
   },
   {
@@ -525,7 +539,7 @@
    "fr": [
     "Disney Plus"
    ],
-   "pop": 1.5,
+   "pop": 1.7,
    "seen1": "2026-12-01"
   },
   {
@@ -558,7 +572,7 @@
     "Netflix",
     "Netflix Standard with Ads"
    ],
-   "pop": 2,
+   "pop": 1.7,
    "url": "https://www.netflix.com/title/82079393",
    "seen1": "2026-12-01"
   },
@@ -572,7 +586,7 @@
    "back": "/6PRP9af2wEqirN0bLAJyc0UHUS3.jpg",
    "text": "Pushing Boulder: A comedy doc that follows Mark Normand from NYC to Dallas for a weekend of 10 shows in an attempt to refine jokes and rework punchlines or as he says \"turn every B into and A\" for his Netflix taping in Boulder, CO two weeks later. We watch the green room hangs and the riffing process on the road all the way up to crafting a bit in-between tapings; Only to find himself back in NYC again back at zero.  Keep pushing that rock Mark.",
    "fr": [],
-   "pop": 0.7,
+   "pop": 0.6,
    "seen1": "2026-12-01"
   },
   {
@@ -602,7 +616,7 @@
     "Netflix Standard with Ads"
    ],
    "pop": 0.5,
-   "url": "https://www.netflix.com/title/82155387",
+   "url": "https://www.netflix.com/us/title/82155387",
    "seen1": "2026-12-01"
   },
   {
@@ -618,7 +632,7 @@
     "HBO Max",
     "HBO Max Amazon Channel"
    ],
-   "pop": 0.6,
+   "pop": 0.7,
    "seen1": "2026-12-01"
   },
   {
@@ -634,7 +648,7 @@
     "Netflix",
     "Netflix Standard with Ads"
    ],
-   "pop": 0.8,
+   "pop": 0.7,
    "url": "https://www.netflix.com/title/81692597",
    "seen1": "2026-12-01"
   },
@@ -664,7 +678,7 @@
     "Netflix",
     "Netflix Standard with Ads"
    ],
-   "pop": 0.4,
+   "pop": 0.3,
    "url": "https://www.netflix.com/title/82155429",
    "seen1": "2026-12-01"
   },
@@ -695,7 +709,7 @@
    "back": "/xGszWixkBIKC6VbxtBMFKlu2xhz.jpg",
    "text": "Trevor Noah's first South African Special in 8 years! Filmed in Tshwane in 2023 in front of 8000+ South Africans the show takes us back into the thick of all the questions we had \"Cupcake has a couch?!?\" \"Will loadshedding ever end?!?\" \"Robots have new management?!?\"",
    "fr": [],
-   "pop": 1,
+   "pop": 0.9,
    "url": "https://www.youtube.com/watch?v=fgH-0FuwshA",
    "seen1": "2026-12-01"
   },
@@ -791,7 +805,7 @@
    "back": null,
    "text": "Jim Gaffigan presents, Live from Old Forester: The Bourbon Set. Full Show 2025.",
    "fr": [],
-   "pop": 0.2,
+   "pop": 0.1,
    "url": "https://www.youtube.com/watch?v=pHzyxWkHWKM",
    "seen1": "2026-12-01"
   },
@@ -808,7 +822,7 @@
     "Netflix",
     "Netflix Standard with Ads"
    ],
-   "pop": 1.3,
+   "pop": 1.4,
    "url": "https://www.netflix.com/title/81697085",
    "seen1": "2026-12-01"
   },
@@ -870,7 +884,7 @@
     "Netflix",
     "Netflix Standard with Ads"
    ],
-   "pop": 0.2,
+   "pop": 0.1,
    "url": "https://www.netflix.com/title/82148368",
    "seen1": "2026-12-01"
   },
@@ -884,7 +898,7 @@
    "back": "/aO7MT32xbSxXwh2EyCWZT0U6Arh.jpg",
    "text": "Thief of Joy blends Soresi’s signature theatrical flair with deeply personal storytelling. Drawing from his life as a theatre kid turned theatre major, he weaves together intimate anecdotes about his relationship, career, and his parents’ divorce, all delivered in the animated style The New York Times calls “silkily feline physicality and frenetic gesticulation.”",
    "fr": [],
-   "pop": 0.6,
+   "pop": 0.7,
    "seen1": "2026-12-01"
   },
   {
@@ -917,7 +931,7 @@
     "HBO Max",
     "HBO Max Amazon Channel"
    ],
-   "pop": 0.8,
+   "pop": 0.7,
    "seen1": "2026-12-01"
   },
   {
@@ -945,7 +959,7 @@
    "fr": [
     "Disney Plus"
    ],
-   "pop": 0.5,
+   "pop": 0.4,
    "seen1": "2026-12-01"
   },
   {
@@ -958,7 +972,7 @@
    "back": null,
    "text": "A comedian's energetic tirade explores modern anxieties and self-analysis, covering various small topics while examining his own behavior and deep-seated insecurities.",
    "fr": [],
-   "pop": 1.4,
+   "pop": 1.7,
    "seen1": "2026-12-01"
   },
   {
@@ -971,7 +985,7 @@
    "back": "/tWNcxEypYoYsXAWHoxtb53RwUnY.jpg",
    "text": "The Landlord Special was filmed in Denver, Colorado at one of the best comedy clubs in the country, Comedy Works. It’s a half hour of stand-up comedy with a story-heavy caboose about nosy, unhinged landlords.",
    "fr": [],
-   "pop": 0.3,
+   "pop": 0.4,
    "seen1": "2026-12-01"
   },
   {
@@ -1020,7 +1034,7 @@
     "HBO Max",
     "HBO Max Amazon Channel"
    ],
-   "pop": 0.8,
+   "pop": 0.7,
    "seen1": "2026-12-01"
   },
   {
@@ -1080,7 +1094,7 @@
     "Netflix",
     "Netflix Standard with Ads"
    ],
-   "pop": 0.4,
+   "pop": 0.5,
    "url": "https://www.netflix.com/title/81759443",
    "seen1": "2026-12-01"
   },
@@ -1113,7 +1127,7 @@
    "fr": [
     "Disney Plus"
    ],
-   "pop": 1.2,
+   "pop": 1.1,
    "seen1": "2026-12-01"
   },
   {
@@ -1142,7 +1156,7 @@
     "Netflix",
     "Netflix Standard with Ads"
    ],
-   "pop": 0.4,
+   "pop": 0.9,
    "url": "https://www.netflix.com/title/81741999",
    "seen1": "2026-12-01"
   },
@@ -1225,7 +1239,7 @@
     "Netflix",
     "Netflix Standard with Ads"
    ],
-   "pop": 0.3,
+   "pop": 0.4,
    "url": "https://www.netflix.com/title/81701768",
    "seen1": "2026-12-01"
   },
@@ -1242,7 +1256,7 @@
     "Netflix",
     "Netflix Standard with Ads"
    ],
-   "pop": 1,
+   "pop": 0.9,
    "url": "https://www.netflix.com/title/81722080",
    "seen1": "2026-12-01"
   },
@@ -1304,7 +1318,7 @@
     "Netflix",
     "Netflix Standard with Ads"
    ],
-   "pop": 0.4,
+   "pop": 0.5,
    "url": "https://www.netflix.com/title/81713903",
    "seen1": "2026-12-01"
   },
@@ -1337,7 +1351,7 @@
    "fr": [
     "Disney Plus"
    ],
-   "pop": 0.5,
+   "pop": 0.8,
    "seen1": "2026-12-01"
   },
   {
@@ -1383,7 +1397,7 @@
     "Netflix",
     "Netflix Standard with Ads"
    ],
-   "pop": 0.6,
+   "pop": 0.7,
    "url": "https://www.netflix.com/title/81140682",
    "seen1": "2026-12-01"
   },
@@ -1400,7 +1414,7 @@
     "Netflix",
     "Netflix Standard with Ads"
    ],
-   "pop": 0.6,
+   "pop": 0.7,
    "url": "https://www.netflix.com/title/81764466",
    "seen1": "2026-12-01"
   },
@@ -1430,7 +1444,7 @@
     "Netflix",
     "Netflix Standard with Ads"
    ],
-   "pop": 0.6,
+   "pop": 0.5,
    "url": "https://www.netflix.com/title/81696724",
    "seen1": "2026-12-01"
   },
@@ -1473,7 +1487,7 @@
     "Netflix",
     "Netflix Standard with Ads"
    ],
-   "pop": 0.4,
+   "pop": 0.5,
    "url": "https://www.netflix.com/title/81697660",
    "seen1": "2026-12-01"
   },
@@ -1506,7 +1520,7 @@
     "Netflix",
     "Netflix Standard with Ads"
    ],
-   "pop": 0.7,
+   "pop": 0.6,
    "url": "https://www.netflix.com/title/81683615",
    "seen1": "2026-12-01"
   },
@@ -1551,7 +1565,7 @@
    "back": "/zci1Su7vMNN7hKdfp3orpuJYSVd.jpg",
    "text": "From his thoughts on aggressively scented trash bags to desk jobs in hell, comedian Demetri Martin delivers a one-of-a-kind stand-up special.",
    "fr": [],
-   "pop": 0.5,
+   "pop": 0.6,
    "url": "https://www.netflix.com/title/81630186",
    "seen1": "2026-12-01"
   },
@@ -1579,7 +1593,7 @@
    "back": "/hVmeQ63Nn9qsBQHt83pyp62NSRG.jpg",
    "text": "Emmy and Grammy nominated comedian Tig Notaro returns with a hilarious and sharply observed stand-up special packed with delightfully awkward misunderstandings, health scares made hilarious, and family moments with her wife and children that are simultaneously sidesplitting and heartwarming. With her signature delivery and celebrated gift for storytelling, Tig’s new hour hits all the right notes.",
    "fr": [],
-   "pop": 0.3,
+   "pop": 0.2,
    "seen1": "2026-12-01"
   },
   {
@@ -1610,7 +1624,7 @@
    "fr": [
     "Plex"
    ],
-   "pop": 0.4,
+   "pop": 0.7,
    "seen1": "2026-12-01"
   },
   {
@@ -1623,7 +1637,7 @@
    "back": "/o5ISL3HMMAf5ARPPcMyEWf25VvT.jpg",
    "text": "Some new material by Dan Soder",
    "fr": [],
-   "pop": 0.2,
+   "pop": 0.3,
    "url": "https://www.youtube.com/watch?v=1Lik3hSyhrY",
    "seen1": "2026-12-01"
   },
@@ -1637,7 +1651,7 @@
    "back": "/jcemCvJPIqEEBaNvFeaGCCOBu2Z.jpg",
    "text": "Jenny Slate proves that being brave for love is worth it—even when it comes to pushing out a baby, stalking your therapist, or trusting your partner to not destroy you.",
    "fr": [],
-   "pop": 0.2,
+   "pop": 0.1,
    "seen1": "2026-12-01"
   },
   {
@@ -1683,7 +1697,7 @@
     "Netflix",
     "Netflix Standard with Ads"
    ],
-   "pop": 0.7,
+   "pop": 0.4,
    "url": "https://www.netflix.com/title/81240800",
    "seen1": "2026-12-01"
   },
@@ -1700,7 +1714,7 @@
     "Netflix",
     "Netflix Standard with Ads"
    ],
-   "pop": 0.3,
+   "pop": 0.2,
    "url": "https://www.netflix.com/title/81729517",
    "seen1": "2026-12-01"
   },
@@ -1717,7 +1731,7 @@
     "Netflix",
     "Netflix Standard with Ads"
    ],
-   "pop": 1.4,
+   "pop": 1.5,
    "url": "https://www.netflix.com/title/81665820",
    "seen1": "2026-12-01"
   },
@@ -1764,7 +1778,7 @@
     "Netflix",
     "Netflix Standard with Ads"
    ],
-   "pop": 0.6,
+   "pop": 0.5,
    "url": "https://www.netflix.com/title/81712167",
    "seen1": "2026-12-01"
   },
@@ -1780,7 +1794,7 @@
    "fr": [
     "Plex"
    ],
-   "pop": 0.5,
+   "pop": 0.4,
    "focus": 49,
    "seen1": "2026-12-01"
   },
@@ -1811,7 +1825,7 @@
     "Netflix",
     "Netflix Standard with Ads"
    ],
-   "pop": 1,
+   "pop": 1.2,
    "url": "https://www.netflix.com/title/81690511",
    "seen1": "2026-12-01"
   },
@@ -1827,7 +1841,7 @@
    "fr": [
     "Plex"
    ],
-   "pop": 0.4,
+   "pop": 0.3,
    "seen1": "2026-12-01"
   },
   {
@@ -1843,7 +1857,7 @@
     "Netflix",
     "Netflix Standard with Ads"
    ],
-   "pop": 0.8,
+   "pop": 0.5,
    "url": "https://www.netflix.com/title/81665900",
    "seen1": "2026-12-01"
   },
@@ -1873,7 +1887,7 @@
    "back": null,
    "text": "Whitney Cummings 6th stand-up special.",
    "fr": [],
-   "pop": 0.2,
+   "pop": 0.1,
    "seen1": "2026-12-01"
   },
   {
@@ -1931,7 +1945,7 @@
     "Netflix",
     "Netflix Standard with Ads"
    ],
-   "pop": 1.5,
+   "pop": 1.6,
    "url": "https://www.netflix.com/title/81635847",
    "seen1": "2026-12-01"
   },
@@ -1945,7 +1959,7 @@
    "back": "/coPvazNXRmXY5G4ZMlxh7QnUTzr.jpg",
    "text": "Todd Barry is back with a brand new stand up special from The Den Theater in Chicago.",
    "fr": [],
-   "pop": 0.4,
+   "pop": 0.3,
    "seen1": "2026-12-01"
   },
   {
@@ -1971,7 +1985,7 @@
    "back": null,
    "text": "Iliza Shlesinger hosts this Just For Laughs gala, introducing stand-up sets from James Acaster, Ivan Decker, Preacher Lawson, Yamaneika Saunders and Tranna Wintour.",
    "fr": [],
-   "pop": 0.6,
+   "pop": 0.5,
    "seen1": "2026-12-01"
   },
   {
@@ -2043,7 +2057,7 @@
     "Netflix",
     "Netflix Standard with Ads"
    ],
-   "pop": 0.6,
+   "pop": 0.7,
    "url": "https://www.netflix.com/title/81605926",
    "seen1": "2026-12-01"
   },
@@ -2087,7 +2101,7 @@
    "back": "/rsjwblrTy574JmDAO9q5WQXA4W8.jpg",
    "text": "Zarna Garg's taking the comedy world by storm with her first streaming stand-up special. As an unapologetic, Indian-Immigrant mom, she has plenty to joke about, and the punch lines come fast and furious.",
    "fr": [],
-   "pop": 0.3,
+   "pop": 0.4,
    "seen1": "2026-12-01"
   },
   {
@@ -2103,7 +2117,7 @@
     "Netflix",
     "Netflix Standard with Ads"
    ],
-   "pop": 0.2,
+   "pop": 0.3,
    "url": "https://www.netflix.com/title/81598434",
    "seen1": "2026-12-01"
   },
@@ -2120,7 +2134,7 @@
     "Netflix",
     "Netflix Standard with Ads"
    ],
-   "pop": 0.8,
+   "pop": 0.7,
    "url": "https://www.netflix.com/title/81619082",
    "seen1": "2026-12-01"
   },
@@ -2134,7 +2148,7 @@
    "back": null,
    "text": "Stavros Halkias’ crowd work special",
    "fr": [],
-   "pop": 0.6,
+   "pop": 1,
    "seen1": "2026-12-01"
   },
   {
@@ -2163,7 +2177,7 @@
     "Netflix",
     "Netflix Standard with Ads"
    ],
-   "pop": 0.2,
+   "pop": 0.3,
    "url": "https://www.netflix.com/title/81636889",
    "seen1": "2026-12-01"
   },
@@ -2177,7 +2191,7 @@
    "back": "/1wDjGqqEgtC390N5yIxNEHbw0iA.jpg",
    "text": "Louis C.K.'s 10th stand-up special filmed in Hollywood at the Dolby Theatre.",
    "fr": [],
-   "pop": 0.5,
+   "pop": 0.6,
    "seen1": "2026-12-01"
   },
   {
@@ -2205,7 +2219,7 @@
    "back": "/nssW6VU3eCRynAn46gqjQ66I9lh.jpg",
    "text": "A stand-up comedy special hosted by Chelsea Handler, recorded at the Just for Laughs Festival in Montreal.",
    "fr": [],
-   "pop": 0.3,
+   "pop": 0.4,
    "seen1": "2026-12-01"
   },
   {
@@ -2218,7 +2232,7 @@
    "back": "/tUnZZrygxpu0KLUHiUfkGEehghM.jpg",
    "text": "With his gruff voice, gentle heart, and ill-fated confidence around hotel buffets, Kyle delivers an hour of keen commentary and messy adventure.",
    "fr": [],
-   "pop": 0.5,
+   "pop": 0.6,
    "seen1": "2026-12-01"
   },
   {
@@ -2234,7 +2248,7 @@
     "Netflix",
     "Netflix Standard with Ads"
    ],
-   "pop": 0.3,
+   "pop": 0.4,
    "url": "https://www.netflix.com/title/81471776",
    "seen1": "2026-12-01"
   },
@@ -2251,7 +2265,7 @@
     "Netflix",
     "Netflix Standard with Ads"
    ],
-   "pop": 1.2,
+   "pop": 1.1,
    "url": "https://www.netflix.com/title/80167499",
    "seen1": "2026-12-01"
   },
@@ -2265,7 +2279,7 @@
    "back": "/j2eSwpLcM2cxutpYNetM8YdMVne.jpg",
    "text": "Award winning comedian Kathleen Madigan delivers another great hour of stand up focusing on her family, the Road, the Midwest, boxed wine and her plan of action if she were to hit a Bigfoot.",
    "fr": [],
-   "pop": 0.4,
+   "pop": 0.5,
    "seen1": "2026-12-01"
   },
   {
@@ -2354,7 +2368,7 @@
     "Netflix",
     "Netflix Standard with Ads"
    ],
-   "pop": 0.4,
+   "pop": 0.3,
    "url": "https://www.netflix.com/title/81649416",
    "seen1": "2026-12-01"
   },
@@ -2384,7 +2398,7 @@
     "Netflix",
     "Netflix Standard with Ads"
    ],
-   "pop": 0.5,
+   "pop": 0.8,
    "url": "https://www.netflix.com/title/81251381",
    "seen1": "2026-12-01"
   },
@@ -2452,7 +2466,7 @@
     "Netflix",
     "Netflix Standard with Ads"
    ],
-   "pop": 0.7,
+   "pop": 0.6,
    "url": "https://www.netflix.com/title/81520120",
    "seen1": "2026-12-01"
   },
@@ -2486,7 +2500,7 @@
     "Netflix",
     "Netflix Standard with Ads"
    ],
-   "pop": 0.4,
+   "pop": 0.5,
    "url": "https://www.netflix.com/title/81485998",
    "seen1": "2026-12-01"
   },
@@ -2503,7 +2517,7 @@
     "Netflix",
     "Netflix Standard with Ads"
    ],
-   "pop": 0.5,
+   "pop": 0.4,
    "seen1": "2026-12-01"
   },
   {
@@ -2519,7 +2533,7 @@
     "Netflix",
     "Netflix Standard with Ads"
    ],
-   "pop": 0.5,
+   "pop": 0.6,
    "url": "https://www.netflix.com/title/81227177",
    "seen1": "2026-12-01"
   },
@@ -2536,7 +2550,7 @@
     "Netflix",
     "Netflix Standard with Ads"
    ],
-   "pop": 0.9,
+   "pop": 1,
    "url": "https://www.netflix.com/title/81591406",
    "seen1": "2026-12-01"
   },
@@ -2569,7 +2583,7 @@
    "fr": [
     "Netflix"
    ],
-   "pop": 0.7,
+   "pop": 0.9,
    "url": "https://www.netflix.com/title/81613412",
    "seen1": "2026-12-01"
   },
@@ -2610,7 +2624,7 @@
    "back": "/k6MXMpu1fHVBOupbYO2sq2baSQk.jpg",
    "text": "Comedian and actress Nikki Glaser takes on a range of topics in her brutally-honest yet conversational style. Whether she’s dishing about sex, outlining the do’s and dont’s of dating (and how to trick someone into marriage), or oversharing about her (not-so-private) parts, Glaser delivers an hour of unapologetic and no-holds-barred comedy around topics often considered “taboo,” and showcases her ability to pivot from humiliating moments to being an empowering voice for women: the kind she yearned for as a confused adolescent.",
    "fr": [],
-   "pop": 0.2,
+   "pop": 0.3,
    "seen1": "2026-12-01"
   },
   {
@@ -2626,7 +2640,7 @@
     "Netflix",
     "Netflix Standard with Ads"
    ],
-   "pop": 0.4,
+   "pop": 0.6,
    "url": "https://www.netflix.com/title/81457341",
    "seen1": "2026-12-01"
   },
@@ -2657,7 +2671,7 @@
    "back": "/ehHOc9Z8k0RR8zmqJ9rzNvmhSH4.jpg",
    "text": "Offering up a hearty dose of Kyle Kinane’s critically-acclaimed brand of observational comedy, the live video recording behind Kinane’s fifth stand-up album, ‘Trampoline In A Ditch’ was recorded in Madison, WI in March 2019.",
    "fr": [],
-   "pop": 0.2,
+   "pop": 0.3,
    "seen1": "2026-12-01"
   },
   {
@@ -2673,7 +2687,7 @@
     "Netflix",
     "Netflix Standard with Ads"
    ],
-   "pop": 0.8,
+   "pop": 0.6,
    "seen1": "2026-12-01"
   },
   {
@@ -2719,7 +2733,7 @@
     "Netflix",
     "Netflix Standard with Ads"
    ],
-   "pop": 0.5,
+   "pop": 0.4,
    "url": "https://www.netflix.com/title/81078615",
    "seen1": "2026-12-01"
   },
@@ -2733,7 +2747,7 @@
    "back": null,
    "text": "In his follow up to his hit special “I Hate Myself” Joe List discusses riding a rollercoaster with children, intercourse with his wife, watching sexy movies with his parents and much more. Filmed live at the Village Underground in NYC and produced independently this is List at the top of his Stand Up game.",
    "fr": [],
-   "pop": 0.2,
+   "pop": 0.3,
    "url": "https://www.youtube.com/watch?v=0MOGB0nBHpg",
    "seen1": "2026-12-01"
   },
@@ -2797,7 +2811,7 @@
     "Netflix",
     "Netflix Standard with Ads"
    ],
-   "pop": 0.5,
+   "pop": 0.4,
    "url": "https://www.netflix.com/title/81140667",
    "seen1": "2026-12-01"
   },
@@ -2814,7 +2828,7 @@
     "Netflix",
     "Netflix Standard with Ads"
    ],
-   "pop": 0.3,
+   "pop": 0.4,
    "url": "https://www.netflix.com/title/81275640",
    "seen1": "2026-12-01"
   },
@@ -2845,7 +2859,7 @@
    "back": "/ibI4ylNFFz9WK82NO2mO0D7s8Yf.jpg",
    "text": "Comedian Moses Storm recounts memories of growing up poor, dumpster diving for food, breaking into country clubs, squaring off with carjackers while naked, and more in this hilarious and heartfelt debut standup special.",
    "fr": [],
-   "pop": 0.8,
+   "pop": 0.7,
    "url": "https://www.hbomax.com/feature/urn:hbo:feature:GYdyb-Q3PFLeZGAEAAAGq",
    "seen1": "2026-12-01"
   },
@@ -2863,7 +2877,6 @@
     "Netflix Standard with Ads"
    ],
    "pop": 0.3,
-   "url": "https://www.netflix.com/title/81251385",
    "seen1": "2026-12-01"
   },
   {
@@ -2918,7 +2931,7 @@
     "Netflix",
     "Netflix Standard with Ads"
    ],
-   "pop": 0.4,
+   "pop": 0.7,
    "url": "https://www.netflix.com/title/81251389",
    "seen1": "2026-12-01"
   },
@@ -2962,7 +2975,7 @@
    "back": "/llhrIMGnNpFqkeKj0tgvOpmN6IN.jpg",
    "text": "Shane Gillis’ debut special recorded live at The Creek and The Cave in Austin, TX.",
    "fr": [],
-   "pop": 0.3,
+   "pop": 0.4,
    "seen1": "2026-12-01"
   },
   {
@@ -3017,7 +3030,7 @@
     "Netflix",
     "Netflix Standard with Ads"
    ],
-   "pop": 3.1,
+   "pop": 3.4,
    "url": "https://www.netflix.com/title/81289483",
    "seen1": "2026-12-01"
   },
@@ -3031,7 +3044,7 @@
    "back": "/AhnHZM9hYHft9V4T6xL3weq35nb.jpg",
    "text": "A docu-comedy special that follows stand-up comedian Rory Scovel as he performs six nights in a row with one difficult, self imposed rule: not using any pre-written material. It all happens in Atlanta at Relapse Theatre, a venue operated by Bob Wood who tells his own unbelievable story of how he slowly and maybe with some questions of legality, converted an abandoned church into one of the best comedy venues in the country.",
    "fr": [],
-   "pop": 0.1,
+   "pop": 0.2,
    "url": "https://www.youtube.com/watch?v=TvXhCayQXkc",
    "seen1": "2026-12-01"
   },
@@ -3045,7 +3058,7 @@
    "back": "/nW6PDtfKk4JSw77sxoTNpx2wSTf.jpg",
    "text": "Comedian Josh Johnson landed his first comedy special, and fans at home will get to see it. The special features Johnson’s humor on variety of topics — from things women expect in their relationships to the effects of the pandemic on our social lives. He also will consider whether his friend’s bird is racist.",
    "fr": [],
-   "pop": 0.5,
+   "pop": 0.7,
    "seen1": "2026-12-01"
   },
   {
@@ -3061,7 +3074,7 @@
     "Netflix",
     "Netflix Standard with Ads"
    ],
-   "pop": 0.5,
+   "pop": 0.6,
    "url": "https://www.netflix.com/title/81248586",
    "seen1": "2026-12-01"
   },
@@ -3092,7 +3105,7 @@
    "back": null,
    "text": "Sam Morril takes the stage, or roof more rather, in this post pandemic self funded special.",
    "fr": [],
-   "pop": 0.2,
+   "pop": 0.5,
    "seen1": "2026-12-01"
   },
   {
@@ -3151,7 +3164,7 @@
     "Netflix",
     "Netflix Standard with Ads"
    ],
-   "pop": 0.4,
+   "pop": 0.6,
    "url": "https://www.netflix.com/title/81159106",
    "seen1": "2026-12-01"
   },
@@ -3165,7 +3178,7 @@
    "back": null,
    "text": "Comedian Beth Stelling takes the stage at Minneapolis’ Varsity Theater to talk sex, drugs, and babies in her hilarious new special Beth Stelling: Girl Daddy. Musing on the ways that sexual pleasure is different for men and women, Stelling’s not ashamed to admit that she always thinks her massage therapist is falling for her – and is not afraid to call male comedians out for making lazy #MeToo jokes. Stelling also shares her takes on being a relationship person, having reverse body dysmorphia, alternative wedding traditions, her relationship with her Orlando-based actor father whose personality is “Fox News,” talking sex with her may-as-well-be-virginal mom, and how her sisters just love to make babies.",
    "fr": [],
-   "pop": 0.3,
+   "pop": 0.4,
    "seen1": "2026-12-01"
   },
   {
@@ -3204,7 +3217,7 @@
    "back": "/yKg4JMSFgmbnf10vyrG6SuqPXwz.jpg",
    "text": "In The Pale Tourist, Gaffigan boldly goes where no stand-up comedian has gone before: everywhere. The two hour-long specials were filmed as part of Gaffigan's The Pale Tourist worldwide tour, in which he traveled the world--in each country meeting people, eating the food, and learning a bit about the history. He would then transform those experiences into a stand-up set of all-new material and perform it for locals and expatriates, before heading on to another destination and doing it all over again. The first Episode is titled Spanish American and features Jim performing in Spain on tour.",
    "fr": [],
-   "pop": 0.2,
+   "pop": 0.1,
    "url": "https://www.primevideo.com/detail/amzn1.dv.gti.88b9a7c1-6aba-1d28-5dd4-201a3d72dedb?ie=UTF8&linkCode=xm2",
    "seen1": "2026-12-01"
   },
@@ -3248,7 +3261,7 @@
     "Netflix",
     "Netflix Standard with Ads"
    ],
-   "pop": 0.7,
+   "pop": 0.5,
    "url": "https://www.netflix.com/title/81121954",
    "seen1": "2026-12-01"
   },
@@ -3262,7 +3275,7 @@
    "back": null,
    "text": "Hasan Minhaj hosts a night of comedy in Montreal, featuring stand-up from Ivan Decker and Jacob Samuel, plus musical comedy duo Flo and Joan.",
    "fr": [],
-   "pop": 1.5,
+   "pop": 1.3,
    "seen1": "2026-12-01"
   },
   {
@@ -3275,7 +3288,7 @@
    "back": "/5gV54g5Ogwavw8qvugOev0H57PQ.jpg",
    "text": "Comedy's \"Bitter Buddha\", Eddie Pepitone, is a ranting absurdist and a self-deprecating rage machine. His random non-sequiturs are a refreshing antidote to stand-up’s standard observations.",
    "fr": [],
-   "pop": 0.9,
+   "pop": 1.2,
    "seen1": "2026-12-01"
   },
   {
@@ -3288,7 +3301,7 @@
    "back": "/pA1y961QhoBtpJkzludRBnBO6B7.jpg",
    "text": "From Dave: Normally I wouldn't show you something so unrefined, I hope you understand.",
    "fr": [],
-   "pop": 2.4,
+   "pop": 2.2,
    "seen1": "2026-12-01"
   },
   {
@@ -3304,7 +3317,7 @@
     "Netflix",
     "Netflix Standard with Ads"
    ],
-   "pop": 0.5,
+   "pop": 0.8,
    "url": "https://www.netflix.com/title/81044582",
    "seen1": "2026-12-01"
   },
@@ -3318,7 +3331,7 @@
    "back": null,
    "text": "Thanks for checking out ASIAN AMERICAN, my all new unreleased stand up set. I'm posting this 26 minutes set or mini-special here on my youtube exclusively. Please subscribe and share a link to this video with anyone who might enjoy it.",
    "fr": [],
-   "pop": 0.1,
+   "pop": 0.2,
    "url": "https://www.youtube.com/watch?v=BpkauJM2u6s",
    "seen1": "2026-12-01"
   },
@@ -3335,7 +3348,7 @@
     "Netflix",
     "Netflix Standard with Ads"
    ],
-   "pop": 0.3,
+   "pop": 0.5,
    "url": "https://www.netflix.com/title/81054700",
    "seen1": "2026-12-01"
   },
@@ -3349,7 +3362,7 @@
    "back": "/3hHPbweChuLcPbaNUX3fSc10UQH.jpg",
    "text": "Turning 50. Finding love again. Buying a house. Experiencing existential dread at Denny's. Life comes at Patton Oswalt fast in this stand-up special.",
    "fr": [],
-   "pop": 1.1,
+   "pop": 1.4,
    "url": "https://www.netflix.com/title/81206879",
    "seen1": "2026-12-01"
   },
@@ -3363,7 +3376,7 @@
    "back": "/qhf5uVKv1wVi3E9fNUZyGWbCr2c.jpg",
    "text": "In Mark’s third comedy hour he covers it all: Drinking, anxiety, gays, naughty words, trans, race & the ladies.",
    "fr": [],
-   "pop": 0.3,
+   "pop": 0.4,
    "seen1": "2026-12-01"
   },
   {
@@ -3396,7 +3409,7 @@
     "Netflix",
     "Netflix Standard with Ads"
    ],
-   "pop": 0.8,
+   "pop": 0.6,
    "url": "https://www.netflix.com/title/82888453",
    "seen1": "2026-12-01"
   },
@@ -3430,7 +3443,7 @@
     "Netflix",
     "Netflix Standard with Ads"
    ],
-   "pop": 0.3,
+   "pop": 0.6,
    "url": "https://www.netflix.com/title/81128796",
    "seen1": "2026-12-01"
   },
@@ -3463,7 +3476,7 @@
     "Netflix",
     "Netflix Standard with Ads"
    ],
-   "pop": 0.6,
+   "pop": 0.5,
    "url": "https://www.netflix.com/title/81157965",
    "seen1": "2026-12-01"
   },
@@ -3480,7 +3493,7 @@
     "Netflix",
     "Netflix Standard with Ads"
    ],
-   "pop": 0.5,
+   "pop": 0.8,
    "url": "https://www.netflix.com/title/81073637",
    "seen1": "2026-12-01"
   },
@@ -3510,7 +3523,7 @@
    "fr": [
     "Plex"
    ],
-   "pop": 0.9,
+   "pop": 0.7,
    "seen1": "2026-12-01"
   },
   {
@@ -3525,7 +3538,7 @@
    "fr": [
     "Plex"
    ],
-   "pop": 0.2,
+   "pop": 0.3,
    "seen1": "2026-12-01"
   },
   {
@@ -3541,7 +3554,7 @@
     "Netflix",
     "Netflix Standard with Ads"
    ],
-   "pop": 0.5,
+   "pop": 0.6,
    "url": "https://www.netflix.com/title/81146199",
    "seen1": "2026-12-01"
   },
@@ -3555,7 +3568,7 @@
    "back": "/9zmBhaOk15xpZNXO2RSfeZ4D2ZN.jpg",
    "text": "Ilana Glazer: The Planet is Burning features Ilana's thoughts on homophobes and Nazis, how crappy women's razors are, and what a joke the patriarchy is.",
    "fr": [],
-   "pop": 0.4,
+   "pop": 0.5,
    "seen1": "2026-12-01"
   },
   {
@@ -3571,7 +3584,7 @@
     "Netflix",
     "Netflix Standard with Ads"
    ],
-   "pop": 0.9,
+   "pop": 1,
    "seen1": "2026-12-01"
   },
   {
@@ -3617,7 +3630,7 @@
     "Netflix",
     "Netflix Standard with Ads"
    ],
-   "pop": 0.3,
+   "pop": 0.4,
    "url": "https://www.netflix.com/title/81062293",
    "seen1": "2026-12-01"
   },
@@ -3651,7 +3664,7 @@
     "Netflix",
     "Netflix Standard with Ads"
    ],
-   "pop": 0.4,
+   "pop": 0.3,
    "url": "https://www.netflix.com/title/81027753",
    "seen1": "2026-12-01"
   },
@@ -3665,7 +3678,7 @@
    "back": "/hWJozkhGRNOdSeMZHF5e6giT1Wk.jpg",
    "text": "In his first HBO comedy special, Gary Gulman offers candid reflections on his struggles with depression through stand-up and short documentary interludes. While speaking to issues of mental health, Gulman also offers his observations on a number of topics, including his admiration for Millennial attitudes toward bullying, the intersection of masculinity and sports, and how his mother's voice is always in his head.",
    "fr": [],
-   "pop": 0.7,
+   "pop": 0.9,
    "seen1": "2026-12-01"
   },
   {
@@ -3681,7 +3694,7 @@
     "Netflix",
     "Netflix Standard with Ads"
    ],
-   "pop": 0.3,
+   "pop": 0.4,
    "url": "https://www.netflix.com/title/81002876",
    "seen1": "2026-12-01"
   },
@@ -3712,7 +3725,7 @@
    "back": "/lGkw6C2cCYqbBdu72iWYdAPYWqE.jpg",
    "text": "Unscripted comedy special from Andrew Schulz. Filmed in Washington DC at the DC Improv.",
    "fr": [],
-   "pop": 0.2,
+   "pop": 0.3,
    "url": "https://www.youtube.com/watch?v=nS_6c4PyJvg",
    "seen1": "2026-12-01"
   },
@@ -3729,7 +3742,7 @@
     "Netflix",
     "Netflix Standard with Ads"
    ],
-   "pop": 2,
+   "pop": 1.7,
    "url": "https://www.netflix.com/title/81140577",
    "seen1": "2026-12-01"
   },
@@ -3778,7 +3791,7 @@
     "Netflix",
     "Netflix Standard with Ads"
    ],
-   "pop": 0.5,
+   "pop": 0.6,
    "url": "https://www.netflix.com/title/81098589",
    "seen1": "2026-12-01"
   },
@@ -3792,7 +3805,7 @@
    "back": "/xn39sBJcZ2oxKfIFZsmJ2FYJudw.jpg",
    "text": "A documentary following Iliza Shlesinger behind-the-scenes as she prepares for her fourth special: Elder Millennial.",
    "fr": [],
-   "pop": 0.5,
+   "pop": 0.3,
    "seen1": "2026-12-01"
   },
   {
@@ -3805,7 +3818,7 @@
    "back": "/ikYI8Gh5E6x4T7mjnHORjyGXzIA.jpg",
    "text": "In his first HBO stand-up comedy special, Ramy Youssef shares candid anecdotes about his life as an Egyptian-American comedian, writer, actor and director.",
    "fr": [],
-   "pop": 0.3,
+   "pop": 0.2,
    "seen1": "2026-12-01"
   },
   {
@@ -3864,7 +3877,7 @@
     "Netflix",
     "Netflix Standard with Ads"
    ],
-   "pop": 0.4,
+   "pop": 0.5,
    "url": "https://www.netflix.com/title/81011598",
    "seen1": "2026-12-01"
   },
@@ -3881,7 +3894,7 @@
     "Netflix",
     "Netflix Standard with Ads"
    ],
-   "pop": 0.3,
+   "pop": 0.5,
    "url": "https://www.netflix.com/title/80227677",
    "seen1": "2026-12-01"
   },
@@ -3929,7 +3942,7 @@
    "back": null,
    "text": "In his sixth stand up release, Minnesotan Chad Daniels delivers a brand new hour of comedy of his unapologetic take on parenting teenagers, how America's gone soft as a nation, his plans for growing old, and...cake.",
    "fr": [],
-   "pop": 0.3,
+   "pop": 0.4,
    "seen1": "2026-12-01"
   },
   {
@@ -3971,7 +3984,7 @@
     "Netflix",
     "Netflix Standard with Ads"
    ],
-   "pop": 0.5,
+   "pop": 0.4,
    "url": "https://www.netflix.com/title/80237903",
    "seen1": "2026-12-01"
   },
@@ -3988,7 +4001,7 @@
     "Netflix",
     "Netflix Standard with Ads"
    ],
-   "pop": 0.2,
+   "pop": 0.3,
    "url": "https://www.netflix.com/title/80218104",
    "seen1": "2026-12-01"
   },
@@ -4002,7 +4015,7 @@
    "back": "/hdoXI2yWLMoQk7A5DtMRm9Yyfo0.jpg",
    "text": "This stand-up special finds Holmes confronting personal truths about the mechanisms of consciousness, the afterlife and Elon Musk, as well as sharing a few thoughts on being a new dad.",
    "fr": [],
-   "pop": 0.2,
+   "pop": 0.3,
    "seen1": "2026-12-01"
   },
   {
@@ -4045,7 +4058,7 @@
    "back": "/woTK6iJFLmHvrqFYdHQH8LS8arm.jpg",
    "text": "Comedian Sam Morril performs. Topics include why babies seem racist; why porn is more body positive than women's magazines; and an awful customer service experience with an airline.",
    "fr": [],
-   "pop": 1.3,
+   "pop": 1.5,
    "seen1": "2026-12-01"
   },
   {
@@ -4061,7 +4074,7 @@
     "Netflix",
     "Netflix Standard with Ads"
    ],
-   "pop": 0.2,
+   "pop": 0.5,
    "url": "https://www.netflix.com/title/80238360",
    "seen1": "2026-12-01"
   },
@@ -4078,7 +4091,7 @@
     "Netflix",
     "Netflix Standard with Ads"
    ],
-   "pop": 0.8,
+   "pop": 1.1,
    "url": "https://www.netflix.com/title/80158802",
    "seen1": "2026-12-01"
   },
@@ -4175,7 +4188,7 @@
    "back": "/kEsUvY9T5SrHs7NgKLeMREPcshy.jpg",
    "text": "Chris Fleming debuts his new hour long comedy show special.",
    "fr": [],
-   "pop": 0.4,
+   "pop": 0.5,
    "seen1": "2026-12-01"
   },
   {
@@ -4225,7 +4238,7 @@
     "Netflix",
     "Netflix Standard with Ads"
    ],
-   "pop": 1.2,
+   "pop": 0.9,
    "url": "https://www.netflix.com/title/80167498",
    "seen1": "2026-12-01"
   },
@@ -4242,7 +4255,7 @@
     "Netflix",
     "Netflix Standard with Ads"
    ],
-   "pop": 0.2,
+   "pop": 0.3,
    "url": "https://www.netflix.com/title/80216224",
    "seen1": "2026-12-01"
   },
@@ -4285,7 +4298,7 @@
    "back": "/wiRJsxQd5pFUmjw77IR9n0Lv0IX.jpg",
    "text": "Comedy legend Dave Chappelle returns to his roots with an all-new stand-up special filmed at the Warner Theatre in Washington, D.C.",
    "fr": [],
-   "pop": 1,
+   "pop": 1.2,
    "url": "https://www.netflix.com/title/80171759",
    "seen1": "2026-12-01"
   },
@@ -4302,7 +4315,7 @@
     "Netflix",
     "Netflix Standard with Ads"
    ],
-   "pop": 0.7,
+   "pop": 0.9,
    "url": "https://www.netflix.com/title/80214478",
    "seen1": "2026-12-01"
   },
@@ -4329,7 +4342,7 @@
    "back": "/hWZpDBERaZYxTJmmtPShH7aEkxz.jpg",
    "text": "Comedian Michelle Wolf stars in her first HBO special — an hour of stand-up featuring her observations on feminism, dating, and other social issues.",
    "fr": [],
-   "pop": 0.5,
+   "pop": 0.7,
    "seen1": "2026-12-01"
   },
   {
@@ -4395,7 +4408,7 @@
     "Netflix",
     "Netflix Standard with Ads"
    ],
-   "pop": 0.3,
+   "pop": 0.4,
    "seen1": "2026-12-01"
   },
   {
@@ -4411,7 +4424,7 @@
     "Netflix",
     "Netflix Standard with Ads"
    ],
-   "pop": 0.4,
+   "pop": 0.5,
    "url": "https://www.netflix.com/title/80184834",
    "seen1": "2026-12-01"
   },
@@ -4458,7 +4471,7 @@
     "Netflix",
     "Netflix Standard with Ads"
    ],
-   "pop": 1.3,
+   "pop": 1.4,
    "url": "https://www.netflix.com/title/80134781",
    "seen1": "2026-12-01"
   },
@@ -4506,7 +4519,7 @@
     "Netflix",
     "Netflix Standard with Ads"
    ],
-   "pop": 0.4,
+   "pop": 0.3,
    "url": "https://www.netflix.com/title/80134826",
    "seen1": "2026-12-01"
   },
@@ -4533,7 +4546,7 @@
    "back": "/xlwFzTxkqoBm3dLkfPSZU0rWS9L.jpg",
    "text": "Comedy icon Dave Chappelle makes his triumphant return to the screen with a pair of blistering, fresh stand-up specials. Filmed at The Palladium in Los Angeles, California, in March 2016.",
    "fr": [],
-   "pop": 0.6,
+   "pop": 0.7,
    "seen1": "2026-12-01"
   },
   {
@@ -4549,7 +4562,7 @@
     "HBO Max",
     "HBO Max Amazon Channel"
    ],
-   "pop": 0.4,
+   "pop": 0.3,
    "seen1": "2026-12-01"
   },
   {
@@ -4612,7 +4625,7 @@
     "Netflix",
     "Netflix Standard with Ads"
    ],
-   "pop": 0.2,
+   "pop": 0.4,
    "url": "https://www.netflix.com/title/80133549",
    "seen1": "2026-12-01"
   },
@@ -4663,7 +4676,7 @@
     "Netflix",
     "Netflix Standard with Ads"
    ],
-   "pop": 0.9,
+   "pop": 1.1,
    "url": "https://www.netflix.com/title/80117628",
    "seen1": "2026-12-01"
   },
@@ -4710,7 +4723,7 @@
     "Netflix",
     "Netflix Standard with Ads"
    ],
-   "pop": 0.5,
+   "pop": 0.8,
    "url": "https://www.netflix.com/title/80992973",
    "seen1": "2026-12-01"
   },
@@ -4750,7 +4763,7 @@
    "back": "/rAdN18tvLEZR2XjyVdWNqY2NVsP.jpg",
    "text": "Filmed at the Ace Theatre in downtown Los Angeles, Emmy award winning comedian Wanda Sykes ponders her life, the world, and what went wrong.",
    "fr": [],
-   "pop": 0.5,
+   "pop": 0.6,
    "seen1": "2026-12-01"
   },
   {
@@ -4763,7 +4776,7 @@
    "back": null,
    "text": "In his third one-hour special, Kyle Kinane talks about why his girlfriend doesn’t need to worry about him cheating, reveals the whitest thing he’s ever said, and explains why you have to keep fashion in mind if you insist on carrying a gun.",
    "fr": [],
-   "pop": 0.3,
+   "pop": 0.2,
    "seen1": "2026-12-01"
   },
   {
@@ -4779,7 +4792,7 @@
     "Netflix",
     "Netflix Standard with Ads"
    ],
-   "pop": 1.2,
+   "pop": 1,
    "url": "https://www.netflix.com/title/80106743",
    "seen1": "2026-12-01"
   },
@@ -4844,7 +4857,7 @@
     "Netflix",
     "Netflix Standard with Ads"
    ],
-   "pop": 1.2,
+   "pop": 1.4,
    "url": "https://www.netflix.com/title/80106124",
    "seen1": "2026-12-01"
   },
@@ -4858,7 +4871,7 @@
    "back": null,
    "text": "In Dan Soder's first hour-long special, he reveals the creepiest thing about his grandmother, admits that his recent breakup was his fault and remembers the hardest thing about being raised by a single mom. Throughout his special, Soder is so laid-back and charming that you'll be grateful he wasn't actually possessed by the devil that one time.",
    "fr": [],
-   "pop": 0.3,
+   "pop": 0.2,
    "seen1": "2026-12-01"
   },
   {
@@ -4888,7 +4901,7 @@
    "back": "/5mvB0czpsp4saUYlzfs62t6cnOS.jpg",
    "text": "Netflix presents standup and two-time Last Comic Standing finalist Gary Gulman. Titled It’s About Time, the tour marks Gulman’s 20th year in comedy and stops at the Bowery Ballroom in New York.",
    "fr": [],
-   "pop": 0.4,
+   "pop": 0.7,
    "seen1": "2026-12-01"
   },
   {
@@ -4917,7 +4930,7 @@
    "back": "/pnbTk8ZVj6OrGS0uiCaknbBSsxA.jpg",
    "text": "Comedian Nikki Glaser talks about relationships and what it means to become an adult woman.",
    "fr": [],
-   "pop": 0.6,
+   "pop": 0.7,
    "seen1": "2026-12-01"
   },
   {
@@ -4933,7 +4946,7 @@
     "Netflix",
     "Netflix Standard with Ads"
    ],
-   "pop": 0.4,
+   "pop": 0.3,
    "url": "https://www.netflix.com/title/80080617",
    "seen1": "2026-12-01"
   },
@@ -4963,7 +4976,7 @@
     "Netflix",
     "Netflix Standard with Ads"
    ],
-   "pop": 1.2,
+   "pop": 0.9,
    "seen1": "2026-12-01"
   },
   {
@@ -5008,7 +5021,7 @@
     "Netflix",
     "Netflix Standard with Ads"
    ],
-   "pop": 0.3,
+   "pop": 0.4,
    "seen1": "2026-12-01"
   },
   {
@@ -5024,7 +5037,7 @@
     "Netflix",
     "Netflix Standard with Ads"
    ],
-   "pop": 0.7,
+   "pop": 0.6,
    "url": "https://www.netflix.com/title/80058424",
    "seen1": "2026-12-01"
   },
@@ -5064,7 +5077,7 @@
    "back": null,
    "text": "Dallas-born comedian Jerry Rocha performs an irreverent comedy routine, sending up everything from scary bus trips to his super scary ex.",
    "fr": [],
-   "pop": 0.6,
+   "pop": 0.7,
    "seen1": "2026-12-01"
   },
   {
@@ -5080,7 +5093,7 @@
     "Netflix",
     "Netflix Standard with Ads"
    ],
-   "pop": 0.2,
+   "pop": 0.3,
    "url": "https://www.netflix.com/title/80043049",
    "seen1": "2026-12-01"
   },
@@ -5094,7 +5107,7 @@
    "back": "/wUw9Zuoieauk1W6kOrI5vdLzeBe.jpg",
    "text": "For this live stand-up special, Brian Regan shakes things up by bringing his signature high-energy social commentary to Radio City Music Hall in a live performance.",
    "fr": [],
-   "pop": 0.3,
+   "pop": 0.4,
    "seen1": "2026-12-01"
   },
   {
@@ -5107,7 +5120,7 @@
    "back": "/m3KFO62nzayEjj8PcuXzWsULLU9.jpg",
    "text": "Known for her distinctive storytelling and offbeat sense of humor, Tig Notaro often draws on her highly personal experiences with no-holds-barred honesty. Over the course of her one-hour show, Notaro tells stories about a number of subjects, including: the search for the perfect Santa Claus; her favorite laugh noises; bringing her fiancée to meet her Mississippi family; TSA screening; flying in small planes; unusual public signs; and more.",
    "fr": [],
-   "pop": 0.3,
+   "pop": 0.4,
    "seen1": "2026-12-01"
   },
   {
@@ -5120,7 +5133,7 @@
    "back": "/iYwFV6QFVCn3Fe8jdwR5jGsBfyU.jpg",
    "text": "Colin Quinn returns to the stage in \"Unconstitutional\" where he tackles 226 years of American Constitutional calamities in 70 Minutes.",
    "fr": [],
-   "pop": 0.4,
+   "pop": 0.3,
    "seen1": "2026-12-01"
   },
   {
@@ -5133,7 +5146,7 @@
    "back": "/y2dbsUVPItjOJ5E6FcDQUcqaawL.jpg",
    "text": "Filmed at the Gramercy Theatre in New York, the hilarious and charming “Full Time Magic” is Nate Bargatze’s first one-hour special. It’s a good thing after wanting to quit comedy early on, he stayed with it simply because he didn’t know who to quit to.",
    "fr": [],
-   "pop": 0.3,
+   "pop": 0.5,
    "seen1": "2026-12-01"
   },
   {
@@ -5159,7 +5172,7 @@
    "back": null,
    "text": "Pun-based comedy show names are an automatic winner, and Ronny Chieng’s Chieng Reaction is a golden example of this. Coming off the back of record-breaking sold out shows at the last two Melbourne International Comedy Festivals, Chieng has had a smooth and well-deserved run into the forefront of Australian comedy.And he’s wasted no time in humorously exploiting this new-found fame - a big red sign spelling out “RONNY” complete with flashing lightbulbs serving as the backdrop for his MICF 2014 show.",
    "fr": [],
-   "pop": 0.5,
+   "pop": 0.7,
    "seen1": "2026-12-01"
   },
   {
@@ -5192,7 +5205,7 @@
     "Netflix",
     "Netflix Standard with Ads"
    ],
-   "pop": 0.3,
+   "pop": 0.5,
    "seen1": "2026-12-01"
   },
   {
@@ -5205,7 +5218,7 @@
    "back": "/b0gVgI3ptWba6xME5rmCuvFVw0.jpg",
    "text": "This material was developed and prepared over the last year or so, mostly in comedy clubs. This special kind of goes back to when he used to just make noises and be funny for no particular reason. It felt right to him to shoot this special in a club to give it that live immediate intimate feeling. The show is about an hour long. The opening act, who is seen at the beginning (good place for an opening act) is Jay London. One of his favorite club comics going way back to the late 80s when he first started in working in New York.",
    "fr": [],
-   "pop": 0.8,
+   "pop": 0.6,
    "seen1": "2026-12-01"
   },
   {
@@ -5221,7 +5234,7 @@
     "Netflix",
     "Netflix Standard with Ads"
    ],
-   "pop": 0.5,
+   "pop": 0.4,
    "url": "https://www.netflix.com/title/70302480",
    "seen1": "2026-12-01"
   },
@@ -5248,7 +5261,7 @@
    "back": null,
    "text": "My debut Comedy Central special, PAID REGULAR, is a tribute to my stand-up origins. I shot in the Original Room at the Comedy Store in Hollywood. It's where half the great comics for the last 40 years have worked out on a nightly basis. It's where I've gone up on stage more than anywhere else in the world. To me, this is what comedy is supposed to look like.  My bits are about me exploring the hackiness of racism, life in weed-challenged NYC, and all the ways you too can challenge authority. And you also get some of my favorite material that we had to cut down for the broadcast edit. The Walking Dead bit was the one that hurt the most to have to cut out for TV. And there's a public service announcement that you should for sure watch with that special person in your life (unless you're both lesbians).",
    "fr": [],
-   "pop": 0.2,
+   "pop": 0.3,
    "seen1": "2026-12-01"
   },
   {
@@ -5261,7 +5274,7 @@
    "back": "/9rPXzn4QrtGQQIi31FCWil4ohCO.jpg",
    "text": "Fresh, unflinching and devastatingly honest, Bill Burr lets loose in this feature length comedy special. Burr shares his essential tips for surviving the zombie apocalypse, exposes how rom-coms ruin great sex and explains how too many childhood hugs may be the ultimate downfall of man.",
    "fr": [],
-   "pop": 0.5,
+   "pop": 0.6,
    "seen1": "2026-12-01"
   },
   {
@@ -5295,7 +5308,7 @@
     "Netflix",
     "Netflix Standard with Ads"
    ],
-   "pop": 0.2,
+   "pop": 0.3,
    "url": "https://www.netflix.com/title/80003481",
    "seen1": "2026-12-01"
   },
@@ -5325,7 +5338,7 @@
     "Netflix",
     "Netflix Standard with Ads"
    ],
-   "pop": 0.5,
+   "pop": 0.6,
    "seen1": "2026-12-01"
   },
   {
@@ -5338,7 +5351,7 @@
    "back": "/qVRwJOSd0pXWtvAXtwqRwDfWuh2.jpg",
    "text": "Katt Williams performs in an all-new stand-up special recorded in front of a live audience at the Citizens Bank Arena in Ontario, California. Williams takes the stage and launches into an hour of frenetic stand-up comedy, covering such topics as the allure of California weed dispensaries; how America handles tragedies; getting rid of racism in 2014; his inspirations and his favorite TV show; homophobia and the first openly gay players in major sports; aggressive police tactics; being sent to a mental institution; doctors and the problem with drug commercials; the pros and cons of being single versus being in a relationship; and more.",
    "fr": [],
-   "pop": 0.8,
+   "pop": 0.9,
    "seen1": "2026-12-01"
   },
   {
@@ -5364,7 +5377,7 @@
    "back": "/pYp2Ms3O04HMkm3aNNXAz3uLuxO.jpg",
    "text": "In her second one-hour Comedy Central special, taped at the Barclay Theatre in Irvine, CA, Whitney dissects her recent breakup, her TV show, and the troubling voices in her head. This extended and uncensored version is sure to keep you laughing for days.",
    "fr": [],
-   "pop": 0.3,
+   "pop": 0.4,
    "seen1": "2026-12-01"
   },
   {
@@ -5377,7 +5390,7 @@
    "back": null,
    "text": "Stand-up comedy from Kevin Hart, before he was a star. Recorded live at Philadelphia's Laff House, where Kevin got his start.",
    "fr": [],
-   "pop": 0.3,
+   "pop": 0.4,
    "seen1": "2026-12-01"
   },
   {
@@ -5420,7 +5433,7 @@
    "back": "/97BohUEEV4trObO9r34MXkUvCtn.jpg",
    "text": "A Todd Barry show consists of two things: amazing jokes and amazing crowd work. In September 2013, he went on a tour without the amazing jokes and did entire shows of riffing and bantering with the audience. Filmed in seven west coast cities, “Todd Barry: The Crowd Work Tour” was directed by Lance Bangs and produced by Louis CK.",
    "fr": [],
-   "pop": 0.3,
+   "pop": 0.4,
    "seen1": "2026-12-01"
   },
   {
@@ -5448,7 +5461,7 @@
    "back": "/kJbDQ04o49lDY3iqjeG5c3WMFz.jpg",
    "text": "\"Women and Black Dudes\" is the first Comedy Central one-hour stand-up special from comedian Neal Brennan. He delivers bold material that dives deep into issues of race and gender. Brennan brings real talk about women, black dudes, and more.",
    "fr": [],
-   "pop": 0.3,
+   "pop": 0.2,
    "seen1": "2026-12-01"
   },
   {
@@ -5461,7 +5474,7 @@
    "back": "/s8cP1G1pt5BTAMIasCVvJEU6LBG.jpg",
    "text": "Performing for a packed house at Spreckels Theater in San Diego, comedian Patton Oswalt delivers a blistering stand-up set in his trademark blend of acerbic wit and unabashed silliness. His topics include a wide array of modern issues, from the future of our nation to daddy/daughter outings gone wrong.",
    "fr": [],
-   "pop": 0.2,
+   "pop": 0.4,
    "seen1": "2026-12-01"
   },
   {
@@ -5474,7 +5487,7 @@
    "back": null,
    "text": "The debut one hour comedy special commedian Ronny Chieng performed at the Edinburgh Fringe Festival 2013. It represents the best of his award winning material from the first 4 years of his career from 2009-2013, from that first small gig in a small room of the University of Melbourne, all the way to the Sydney Opera House, Melbourne's Town Hall, London's SOHO theatre and Montreal's Just For Laughs TV Gala. Thank you for reading this blurb and say no to drugs.",
    "fr": [],
-   "pop": 0.5,
+   "pop": 0.6,
    "seen1": "2026-12-01"
   },
   {
@@ -5500,7 +5513,7 @@
    "back": null,
    "text": "From London to Letterman, Trevor Noah has been through 6 countries since his last wildly successful tour (That's Racist) of his homeland. With all new material, his new show, It's My Culture, takes you with him on his travels from New Zealand to Zambia, New York and London. South Africa's pre-eminent comic is to tour in his favourite place, home. It's My Culture shines Trevor in a global spotlight without ever forgetting the country where it all started. The craziness of home on the world stage lets everybody know: it's his culture.",
    "fr": [],
-   "pop": 0.2,
+   "pop": 0.4,
    "seen1": "2026-12-01"
   },
   {
@@ -5529,7 +5542,7 @@
     "Netflix",
     "Netflix Standard with Ads"
    ],
-   "pop": 0.3,
+   "pop": 0.4,
    "seen1": "2026-12-01"
   },
   {
@@ -5542,7 +5555,7 @@
    "back": "/Mm8xJ0YWxx9i5eA2OZKsudETvF.jpg",
    "text": "Marc Maron returns to his old stomping grounds for an intimate special in which he takes stock of himself. More than ever, Maron is raw and hilariously honest as he dissects his own neuroses and self-loathing while providing outrageous anecdotes from his personal life, in which he starts to realize the hurt isn't real, it's just \"Thinky Pain.\"",
    "fr": [],
-   "pop": 0.4,
+   "pop": 0.3,
    "seen1": "2026-12-01"
   },
   {
@@ -5581,7 +5594,7 @@
    "back": "/zMoMgkmkLIgWIh3GklwJUo14Wae.jpg",
    "text": "Mike Birbiglia shares a lifetime of romantic blunders and misunderstandings. On this painfully honest but hilarious journey, Birbiglia struggles to find reason in an area where it may be impossible to find: love.",
    "fr": [],
-   "pop": 0.3,
+   "pop": 0.4,
    "seen1": "2026-12-01"
   },
   {
@@ -5620,7 +5633,7 @@
    "back": "/y9CeLvlcDvbt6mIlh8GuyH17e8p.jpg",
    "text": "Captures the laughter, energy and mayhem from Hart's 2012 \"Let Me Explain\" concert tour, which spanned 10 countries and 80 cities, and generated over $32 million in ticket sales.",
    "fr": [],
-   "pop": 1,
+   "pop": 1.3,
    "seen1": "2026-12-01"
   },
   {
@@ -5685,7 +5698,7 @@
    "back": "/fEMUwqYwHQq5lokxGI1BsSG0LFK.jpg",
    "text": "Filmed at the Celebrity Theatre in Phoenix, AZ on February 15th and 16th, 2013, Oh My God is Louis C.K.'s fifth stand-up special, his first for HBO since 2007's Shameless, and his first since winning a Emmy Award for writing on his acclaimed show on FX, Louie.  Performed in the round in front of a live audience, he discusses such topics as the food chain, animals, divorce, strange anecdotes, broken morality, murder and mortality.",
    "fr": [],
-   "pop": 1.1,
+   "pop": 1.2,
    "seen1": "2026-12-01"
   },
   {
@@ -5724,7 +5737,7 @@
    "back": null,
    "text": "Hannah doesn’t smile much and she laughs even less. For a comedian, that’s a bit like being a Transformer who doesn’t fancy driving. But don’t let that deter you. There is great pleasure to be had in laughing at her.  Barry Award-nominated for Best Show at the 2011 Melbourne Comedy Festival (where she had to be moved to a bigger venue following ticket demand) and for Best Comedy at the prestigious 2011 Helpmann Award, Mrs Chuckles is a tale of mild success and utter failure told in a manner of vague indifference and total incredulity. It is mostly funny and only fleetingly offensive.",
    "fr": [],
-   "pop": 0.1,
+   "pop": 0.2,
    "seen1": "2026-12-01"
   },
   {
@@ -5737,7 +5750,7 @@
    "back": null,
    "text": "Trevor Noah is back, rubbing our noses in the many faces of racism in his new one-man show, recorded live at the Lyric Theatre. This record-breaking show boasts 80 sold-out performances and promises to be his best performance yet.",
    "fr": [],
-   "pop": 0.9,
+   "pop": 1.1,
    "seen1": "2026-12-01"
   },
   {
@@ -5752,7 +5765,7 @@
    "fr": [
     "Plex"
    ],
-   "pop": 0.4,
+   "pop": 0.3,
    "seen1": "2026-12-01"
   },
   {
@@ -5778,7 +5791,7 @@
    "back": "/6j5uzDig252UWwEInWa2QKUpGQK.jpg",
    "text": "There's something magical about an Australian accent that seems to make even the most caustic wit come off with good-natured charm. And that delicate blend of deviant behavior and good intentions has skyrocketed Aussie comic Jim Jefferies to international acclaim with critics and fans alike. In this new hour-long special, the man hailed by Q Magazine as \"Britain's most offensive stand-up comedian\" shares fresh tales from his life on the edge, including a menage a trois in Montreal and attending a party where God is on the guest list.",
    "fr": [],
-   "pop": 0.2,
+   "pop": 0.3,
    "seen1": "2026-12-01"
   },
   {
@@ -5791,7 +5804,7 @@
    "back": "/oxfy13y4hQKx5KygblMuCEILoSz.jpg",
    "text": "Demetri Martin entertains the New York City audience with a terrific set that brings the hysterical wonders of his smart, quick witted imagination to life.",
    "fr": [],
-   "pop": 0.5,
+   "pop": 0.7,
    "seen1": "2026-12-01"
   },
   {
@@ -5804,7 +5817,7 @@
    "back": null,
    "text": "Ari Shaffir Revenge for the Holocaust (2012) Comedy Special",
    "fr": [],
-   "pop": 0.1,
+   "pop": 0.2,
    "seen1": "2026-12-01"
   },
   {
@@ -5817,7 +5830,7 @@
    "back": null,
    "text": "Comedian Gary Gulman performs at the Wilbur Theatre in Boston. Topics include the financial crisis; renting movies; and a conversation between Bill Gates and Donald Trump.",
    "fr": [],
-   "pop": 0.2,
+   "pop": 0.3,
    "seen1": "2026-12-01"
   },
   {
@@ -5830,7 +5843,7 @@
    "back": "/bqvyaOAN1xycxNjLxcZjVQ6IOkf.jpg",
    "text": "Katt Williams ushers in Kattpacalypse, exploding with more energy than an atomic bomb and riffing on everything from Doomsday to Obama. Katt Williams has been the best selling urban comic in the last 10 years and proved to have explosive sales across all platforms from DVD to tours.",
    "fr": [],
-   "pop": 0.6,
+   "pop": 0.4,
    "seen1": "2026-12-01"
   },
   {
@@ -5843,7 +5856,7 @@
    "back": "/demjv9TW7Ip4sZCSaQQsciqSecn.jpg",
    "text": "Taking the stage in Washington, D.C., funnyman Bill Burr brings his stinging brand of humor to the spotlight, uncorking a profanity-laced, incisive routine that pokes fun at plastic surgery, reality TV, gold diggers and more.",
    "fr": [],
-   "pop": 0.7,
+   "pop": 0.6,
    "seen1": "2026-12-01"
   },
   {
@@ -5856,7 +5869,7 @@
    "back": "/t5gv0J77HrremEVWsWEckzO3v9a.jpg",
    "text": "Super Crazy is the first feature length special from New York City's Todd Barry.",
    "fr": [],
-   "pop": 0.2,
+   "pop": 0.3,
    "seen1": "2026-12-01"
   },
   {
@@ -5886,7 +5899,7 @@
    "back": "/pn9jdyGTBPZrvnOfWzhGLPuQfHI.jpg",
    "text": "Infectiously funny and painfully honest, Jo hits on such topics as the joys and struggles of fatherhood, growing up with strong and opinionated Filipino women, sleep apnea, and role playing. If you don't already know Jo from his stand-up or regular roundtable appearances on Chelsea Lately, it's time that you do. Ting ting!",
    "fr": [],
-   "pop": 0.5,
+   "pop": 0.6,
    "seen1": "2026-12-01"
   },
   {
@@ -5913,7 +5926,6 @@
    "text": "Stand-up comedian John Mulaney tackles such red-hot topics as quicksand, Motown singers and an elderly man he once met in a bathroom.",
    "fr": [],
    "pop": 0.3,
-   "url": "https://www.netflix.com/title/70298251",
    "seen1": "2026-12-01"
   },
   {
@@ -5979,7 +5991,7 @@
    "back": "/fFjYY6JFmbZwt6FpMNkY6JLirk3.jpg",
    "text": "Patton Oswalt brings his deeply insightful, creative comedy to topics such as trying to be a good example for his daughter, his bewilderment at why we still have circuses, and his run-ins with crack addicts in New York.",
    "fr": [],
-   "pop": 0.9,
+   "pop": 1,
    "seen1": "2026-12-01"
   },
   {
@@ -6018,7 +6030,7 @@
    "back": "/hoUCwROuEl2FIRCMEHmbVR6grp2.jpg",
    "text": "In his special, rising star Nick Kroll (\"The League,\" “Date Night,” \"Get Him to the Greek\") blows the doors off the time-honored one-hour format by weaving in hilarious short films, as well as appearances by his infamous characters Fabrice Fabrice, Bobby Bottleservice, El Chupacabra and Oh, Hello (featuring John Mulaney, “COMEDY CENTRAL Presents” and “Saturday Night Live”). This seminal comedy event marks the arrival of an exciting new voice in stand-up and is definitely not to be missed.",
    "fr": [],
-   "pop": 1,
+   "pop": 0.8,
    "seen1": "2026-12-01"
   },
   {
@@ -6057,7 +6069,7 @@
    "back": null,
    "text": "From Lord Have Mercy to A Pimp Named Slickback, original comedy freak Katt Williams has made his mark inhabiting a hustler's gallery of fast-and-loose personae. This real-deal documentary tracks the actor's rise from young stand-up to BET staple. Along with never-seen footage from early stand-up performances and backstage glimpses of Williams at work, the film includes interviews with Jeremy Piven, Damon Wayans, Snoop Dogg and Kathy Griffin.",
    "fr": [],
-   "pop": 0.5,
+   "pop": 0.3,
    "seen1": "2026-12-01"
   },
   {
@@ -6083,7 +6095,7 @@
    "back": "/cX2sEaXC4caa6kTuqNhDZdB9wu2.jpg",
    "text": "It’s always been a dream of mine to do a show at the Fillmore. The name itself is synonymous with legendary performances. Countless iconic musicians and comedians have been on that stage. To be a part of that history was something I’ll never forget. As much as I was trying to keep my head together before the show, I couldn’t help but feel like a tourist or just some random dude who won a contest. LET IT GO represents the culmination of material I developed on the road from 2008-2009. As always thanks to everyone who came out to my shows, laughed at the funny stuff and stared during the bombing. I hope you enjoy it. – Bill Burr",
    "fr": [],
-   "pop": 0.7,
+   "pop": 0.6,
    "seen1": "2026-12-01"
   },
   {
@@ -6096,7 +6108,7 @@
    "back": "/bSHrXYTdobyOfEuNMSx81wUnjSb.jpg",
    "text": "Taped at Washington D.C.’s Sidney Harmon Hall, “Whitney Cummings: Money Shot” features Cummings commenting on male strippers, fake boobs and getting spanked in the bedroom, among other things, in this hilarious performance. It’s not every day a funny lady reveals the best way to punish a boyfriend, what it’s really like to date a vampire, the similarities between The Food Network and porn and the “emotional ninja” tactics all women have at their disposal!",
    "fr": [],
-   "pop": 0.5,
+   "pop": 0.3,
    "seen1": "2026-12-01"
   },
   {
@@ -6122,7 +6134,7 @@
    "back": null,
    "text": "Trevor Noah is back in a longer production of roughly 2 hours. The update show features footage from the previous show and includes roughly 50 minutes of new material.",
    "fr": [],
-   "pop": 1,
+   "pop": 0.8,
    "seen1": "2026-12-01"
   },
   {
@@ -6148,7 +6160,7 @@
    "back": "/pm5YOQhaNaJILOLfcEVxRBNxGVX.jpg",
    "text": "In this unique and dynamic live concert experience, Louis C.K.'s exploration of life after 40 destroys politically correct images of modern life with thoughts we have all had...but would rarely admit to.",
    "fr": [],
-   "pop": 1.3,
+   "pop": 1,
    "seen1": "2026-12-01"
   },
   {
@@ -6161,7 +6173,7 @@
    "back": "/ksT1dngsDfhE2lMu7MI1iGQshRm.jpg",
    "text": "Aziz Ansari presents his highly anticipated debut hour long stand-up special. The critically acclaimed stand-up and actor (Parks and Recreation, Funny People) discusses topics ranging from sheets with fraudulent thread counts to the chubbiness of his young cousin Harris. Also included is a special encore performance from Raaaaaaaandy.",
    "fr": [],
-   "pop": 0.3,
+   "pop": 0.5,
    "seen1": "2026-12-01"
   },
   {
@@ -6200,7 +6212,7 @@
    "back": null,
    "text": "Comedian Katt Williams talks intimately about his family, career, god, his future and the state of the comedy business",
    "fr": [],
-   "pop": 0.5,
+   "pop": 0.3,
    "seen1": "2026-12-01"
   },
   {
@@ -6213,7 +6225,7 @@
    "back": "/iK3PdcnzsmkXTCCm8Ezkr0QoqKJ.jpg",
    "text": "Smart. Outspoken. Opinionated. Three-time Emmy Award winner Wanda Sykes is back! Reigning over everything from television sitcoms to feature films, this comedienne extraordinaire has returned in her second solo HBO comedy special, I’MA BE ME. Live from Washington, D.C. and edgier than ever, Wanda holds nothing back as she riffs on the perks of having a Black president, coming out, getting married, motherhood, aging, and twenty-first century pirates. With her trademark wit, Wanda shocks and astonishes at every turn in this feature-length special.",
    "fr": [],
-   "pop": 0.6,
+   "pop": 0.4,
    "seen1": "2026-12-01"
   },
   {
@@ -6226,7 +6238,7 @@
    "back": "/1mQ95kdeyMIZ7BkFlOmmrt2PdLf.jpg",
    "text": "The critically-acclaimed comedian, actor, writer, and voice of Remy the Rat (the Oscar®-winning Ratatouille) takes time out from his many film and television outings to return to the comedy stage for his fourth stand-up special.",
    "fr": [],
-   "pop": 0.4,
+   "pop": 0.2,
    "seen1": "2026-12-01"
   },
   {
@@ -6255,7 +6267,7 @@
     "Netflix",
     "Netflix Standard with Ads"
    ],
-   "pop": 0.5,
+   "pop": 0.3,
    "url": "https://www.netflix.com/title/70113636",
    "seen1": "2026-12-01"
   },
@@ -6269,7 +6281,7 @@
    "back": null,
    "text": "Raw, wild and hilariously funny, Bert Kreischer stars in \"Comfortably Dumb,\" his debut comedy concert that follows his scene stealing appearances on Comedy Central and FX. He is one of today's hottest, most inventive comedians, something that a few years ago would have been deemed virtually impossible. Especially to Bert. It wasn't long ago when Rolling Stone Magazine named him \"the number one party animal in the nation!\" when this dedicated underachiever made a career out of attending Florida State University, a seven year adventure that became the basis for National Lampoon's hit movie, \"Van Wilder.\" Now Bert has finally grown up. Sort of. And the result is a sold-out event destined to become a classic. This is your chance to party with the original party animal.",
    "fr": [],
-   "pop": 0.5,
+   "pop": 0.6,
    "seen1": "2026-12-01"
   },
   {
@@ -6282,7 +6294,7 @@
    "back": "/gLGXj5NEGNISyf8JKvGQQ9pyC8e.jpg",
    "text": "Fresh off the heels of appearing in movies like Superhero Movie and The 40 Year-Old Virgin, fast-talking comedian Kevin Hart stars in this live stand-up performance where he makes fun of everything and everybody - especially himself.",
    "fr": [],
-   "pop": 1.4,
+   "pop": 1.3,
    "seen1": "2026-12-01"
   },
   {
@@ -6295,7 +6307,7 @@
    "back": "/xAl4Z4e3cX5UBppxUMqJ2218rS2.jpg",
    "text": "Jo Koy details life with his Filipino mom, the advantages of dancing like Michael Jackson and the strangeness of touring the South as an Asian American.",
    "fr": [],
-   "pop": 0.4,
+   "pop": 0.3,
    "seen1": "2026-12-01"
   },
   {
@@ -6321,7 +6333,7 @@
    "back": "/Ajjqvvg0qIley8ANlxmP60ONOlX.jpg",
    "text": "Last year’s critically acclaimed show ‘30’ sold out every night at the Edinburgh Festival and his UK and US tours. From those tours, Jeffries, the controversial Aussie stand-up, brings you his debut DVD, Contraband Live. Succeeding with jokes that most comedians wouldn't touch, and an ability to both charm and offend the crowd in equal measure, Jim is regarded as one of comedy’s fastest rising young stars. His brash confrontational style has made him one of the most sought after comics on the world stage, appearing on numerous TV shows and performing at all the major comedy and music festivals across Europe and the US. He has hosted the NME Awards in LA and narrowly avoided being bombed whilst performing to the troops in Iraq.",
    "fr": [],
-   "pop": 0.6,
+   "pop": 0.4,
    "seen1": "2026-12-01"
   },
   {
@@ -6334,7 +6346,7 @@
    "back": "/miFsgaP3u8CKiwQ0aSMrefNnM7R.jpg",
    "text": "Profane, vulgar and obscenely funny, Louis C.K. insists on telling the truth, whether you like it or not! Join the Emmy Award-winning stand-up comic and TV star (Lucky Louie) as he shares his thoughts on the stuff everyone thinks about -- male bodily fluids, the joys of being white, the difference between women and girls -- but never has the nerve to say. It's Louis C.K. at his risk-taking best: fearless, honest and totally outrageous! Nominated for the 2009 Emmy for Outstanding Writing for a Variety, Music or Comedy Special",
    "fr": [],
-   "pop": 1.1,
+   "pop": 1,
    "seen1": "2026-12-01"
   },
   {
@@ -6347,7 +6359,7 @@
    "back": "/idR3c61Cnu5W103bXcii3D386qY.jpg",
    "text": "An HBO special edited from three performances from Chris Rock's 2008 comedy tour: London (dark suit, dark shirt), Johannesburg (black suit, white shirt) and New York (shiny jacket). Topics include the ongoing presidential campaign, the possibility of a black president, George W. Bush, gas prices, low-paid jobs, ringtones and bottled water, sex, relationships and the correct use of the n-word",
    "fr": [],
-   "pop": 1.1,
+   "pop": 1.2,
    "seen1": "2026-12-01"
   },
   {
@@ -6360,7 +6372,7 @@
    "back": null,
    "text": "Brian Regan is back in his second all-new Comedy Central special, \"The Epitome of Hyperbole.\" Watch as he exposes the truth behind psychics, discusses the stupidest crimes, and offers his suggestions on how to improve the opera. With his easygoing manner and physical brand of humor, it's clear why Brian Regan is one of today's most respected comedians.",
    "fr": [],
-   "pop": 0.4,
+   "pop": 0.2,
    "seen1": "2026-12-01"
   },
   {
@@ -6399,7 +6411,7 @@
    "back": null,
    "text": "Dave Attell is funnier and more outlandish than ever in his first solo HBO, special, a 60-minute concert performed in front of a live audience at The Lincoln Theater, the venerable Washington DC venue. Attell's sarcastic wit and quick-fire delivery prove why he has earned the reputation as a \"comic's comic\" and was dubbed one of the\"25 Funniest People in America\" by Entertainment Weekly. His decidedly adult brand of comedy covers everything including alcohol consumption, dating current events and celebrities, and everything else on his mind.",
    "fr": [],
-   "pop": 0.3,
+   "pop": 0.2,
    "seen1": "2026-12-01"
   },
   {
@@ -6412,7 +6424,7 @@
    "back": "/4HPdnP4F8dcKwLh3WZuQ8uFdEmp.jpg",
    "text": "Stand-up comedian Katt Williams stars in this feature-length comedy. The film follows Katt as he takes a trip to Hollywood, where he hopes to break into the movie industry. But Katt's dreams lie in tatters when he is cast in increasingly ridiculous and stereotyped roles, so he remembers where his real loyalties lie, and sets off on a stand-up comedy road trip.",
    "fr": [],
-   "pop": 0.9,
+   "pop": 0.8,
    "seen1": "2026-12-01"
   },
   {
@@ -6425,7 +6437,7 @@
    "back": "/3OzoNpSu8TxdwX5bbFwRtzV4rwp.jpg",
    "text": "Gabriel Iglesias is one of the fastest-rising comics today! With his unique brand of humor, lovable stage presence and wide range of voices and impressions, it's no wonder that he already has a huge fan following. Now you can see Comedy Central's \"Comic of the Year\" in his sold-out performance at the historic Fox Theatre in Bakersfield, California!",
    "fr": [],
-   "pop": 0.9,
+   "pop": 0.8,
    "seen1": "2026-12-01"
   },
   {
@@ -6490,7 +6502,7 @@
    "back": "/iLbAMWDVAmDbnDVx32K1O69DG47.jpg",
    "text": "Wanda Sykes has been called \"one of the funniest stand up comics\" by her peers and ranks among Entertainment Weekly's 25 Funniest People in America. She won an Emmy in 2003 for her work on Inside the NFL and was showcased for 5 years on HBO's The Chis Rock Show and Curb Your Enthusiasm. Now catch her hilarious stand up skills in this side-splitting program where she serves up comic truth and turns common sense into thought-provoking humor.",
    "fr": [],
-   "pop": 0.5,
+   "pop": 0.4,
    "seen1": "2026-12-01"
   },
   {
@@ -6529,7 +6541,7 @@
    "back": null,
    "text": "Standup special recorded at The Funny Bone in Newport, Kentucky.",
    "fr": [],
-   "pop": 0.6,
+   "pop": 0.8,
    "seen1": "2026-12-01"
   },
   {
@@ -6542,7 +6554,7 @@
    "back": "/gtNNQrQafwHh0N1eK9Sc7fJIY4v.jpg",
    "text": "Acclaimed St. Louis comic Kathleen Madigan unleashes her sarcastic, perfectly timed delivery on such subjects as George W. Bush, tattoos, math, sports, aliens and more in this hilarious stand-up performance. Voted Best Female Stand-up at the American Comedy Awards, Madigan -- a former journalist and Mid-Missouri Hoop Shoot champion -- shows no mercy in this scathing set recorded during a live show in Denver.",
    "fr": [],
-   "pop": 0,
+   "pop": 0.2,
    "seen1": "2026-12-01"
   },
   {
@@ -6572,7 +6584,7 @@
    "back": "/bRNF2Ik99DkyNqTDTlGlEEBo7gc.jpg",
    "text": "Well-traveled comedian and 'Late Night with Conan O'Brien' regular Bill Burr steps into the spotlight in this stand-up special.",
    "fr": [],
-   "pop": 0.2,
+   "pop": 0.3,
    "seen1": "2026-12-01"
   },
   {
@@ -6585,7 +6597,7 @@
    "back": "/676IkevQYlD5Z8EZBBVPzJSpmuo.jpg",
    "text": "If you're a fan of late-night talk shows then, whether you know it or not, you know Emmy Award-winning Louis CK. That's because he has written hilarious bits for all the titans of late-night comedy. Now he's becoming a household name in his own right. Filmed live and uncensored before a raucous One Night Stand audience, CK riffs on the absurdities of married life and countless other everyday observations with a skewed vision and often apocalyptic sense of wisdom that is earning him a cult following among fans of standup. See why he made Entertainment Weekly's it list and was selected by Variety in 2000 as one of the Ten Comics to Watch. Spend an evening with CK, the comedian who is putting the f-u back in funny.",
    "fr": [],
-   "pop": 0.3,
+   "pop": 0.5,
    "seen1": "2026-12-01"
   },
   {
@@ -6637,7 +6649,7 @@
    "back": "/xCQqp8wiKwEqsJJfT7i3bVnzThS.jpg",
    "text": "This contains some of Brian Regan's best stand-up comedy including: Emergency Room, Visiting the Doctor, Food, UPS, Refrigerator, Phones and Codes, Airline Stuff, Inventions, Eye Doctor, Dinner Party",
    "fr": [],
-   "pop": 0.5,
+   "pop": 0.4,
    "seen1": "2026-12-01"
   },
   {
@@ -6650,7 +6662,7 @@
    "back": null,
    "text": "In this special, Patton Oswalt expresses his thoughts on many things in his life including his friends and his girlfriend in particular, who he thinks sucks the funny out of him. He explains why babies are a \"bag of poop\" and eating dinner at Black Angus is fit for a king. Oswalt holds nothing back when he deliverers his punch-lines! It's an hour of over-exuberant comedy!",
    "fr": [],
-   "pop": 0.4,
+   "pop": 0.3,
    "seen1": "2026-12-01"
   },
   {
@@ -6676,7 +6688,7 @@
    "back": "/8EXo0DKmAJV7LMkIG489fbU02jQ.jpg",
    "text": "Chris Rock, the three-time Emmy Award-winner, comedian, actor, and host of HBO's acclaimed The Chris Show, stars in his fourth solo stand-up special for HBO, Chris Rock: Never Scared. Featuring his unique, insightful, and hilarious views on a host of social, political and, celebrity issues, Rock confirms his stature as the leading comic of our time.",
    "fr": [],
-   "pop": 1.2,
+   "pop": 1.1,
    "seen1": "2026-12-01"
   },
   {
@@ -6702,7 +6714,7 @@
    "back": null,
    "text": "Wanda Sykes talks relationships, politics and strip clubs in her second stand-up special.",
    "fr": [],
-   "pop": 0.5,
+   "pop": 0.3,
    "seen1": "2026-12-01"
   },
   {
@@ -6728,7 +6740,7 @@
    "back": "/ufu9aqbBVQIMxvrA2zJyGsQMlv1.jpg",
    "text": "Chris Rock brings his critically acclaimed brand of social commentary-themed humour to this HBO Special, extolling his razor-sharp wit and wisdom on such topics as gun control, President Clinton, homophobia, racism, black leaders and relationships.",
    "fr": [],
-   "pop": 1.2,
+   "pop": 1.1,
    "seen1": "2026-12-01"
   },
   {
@@ -6767,7 +6779,7 @@
    "back": "/qLr0ICUF9B4uiCnCllwBoERKiga.jpg",
    "text": "Dave gets his own HBO special, filmed in San Francisco",
    "fr": [],
-   "pop": 0.8,
+   "pop": 0.7,
    "seen1": "2026-12-01"
   },
   {
@@ -6780,7 +6792,7 @@
    "back": null,
    "text": "Louis C.K.'s first comedy special, filmed live at the Fillmore in San Francisco.",
    "fr": [],
-   "pop": 0.6,
+   "pop": 0.7,
    "seen1": "2026-12-01"
   },
   {
@@ -6793,7 +6805,7 @@
    "back": null,
    "text": "Dave Attell brings us more of his good old stand-up jokes about cow sex and trash trucks in this half-hour comedy special.",
    "fr": [],
-   "pop": 0.4,
+   "pop": 0.5,
    "seen1": "2026-12-01"
   },
   {
@@ -6806,7 +6818,7 @@
    "back": "/16wkjUkRjfzMr6htaeSAGK8zekH.jpg",
    "text": "A true equal-opportunity offender, Chris Rock's brand of humor will make you think after you're done laughing.",
    "fr": [],
-   "pop": 1.1,
+   "pop": 1.2,
    "seen1": "2026-12-01"
   },
   {
@@ -6845,7 +6857,7 @@
    "back": null,
    "text": "Stand-Up Confidential is a 1987 stand-up comedy special and the first starring Jerry Seinfeld with some skit inserts which were co-written by Joel Hodgson. The special aired on HBO on September 5, 1987 from Los Angeles, California.",
    "fr": [],
-   "pop": 0.3,
+   "pop": 0.4,
    "seen1": "2026-12-01"
   }
  ]
